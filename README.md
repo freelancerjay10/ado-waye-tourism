@@ -20,3 +20,5 @@ A responsive, single-page tourism website built with plain HTML, CSS and JavaScr
 Open `index.html` and replace `YOUR-EMAIL@example.com` with your real tourism contact email. Add your WhatsApp number, social media links, confirmed tour details, fees, opening times and local safety information when available.
 
 The page describes local legends as folklore and avoids claiming that the lake is scientifically bottomless. Confirm landmark names and descriptions with local custodians before final publication.
+
+Ado-Waye Tourism Website
