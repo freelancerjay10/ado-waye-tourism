@@ -232,5 +232,176 @@
     }));
     document.getElementById('year').textContent = new Date().getFullYear();
   </script>
+  <!-- Ado-Waye Tourism: Contact & Inquiry Section
+     Copy this section into your website's index.html before the footer.
+     The inquiry form opens WhatsApp with the visitor's message pre-filled. -->
+<section id="contact" class="aw-contact" aria-labelledby="aw-contact-title">
+  <style>
+    .aw-contact {
+      --aw-green: #174b35;
+      --aw-lime: #b8d96b;
+      --aw-ink: #183126;
+      --aw-muted: #64736a;
+      padding: clamp(3rem, 7vw, 5.5rem) 1.25rem;
+      color: var(--aw-ink);
+      background: linear-gradient(145deg, #f4f8ed 0%, #fff 55%, #e8f1df 100%);
+      font-family: inherit;
+    }
+    .aw-contact * { box-sizing: border-box; }
+    .aw-contact-wrap { max-width: 1100px; margin: 0 auto; }
+    .aw-contact-heading { max-width: 650px; margin-bottom: 2rem; }
+    .aw-contact-kicker {
+      display: inline-block; margin: 0 0 .65rem; color: var(--aw-green);
+      font-size: .78rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase;
+    }
+    .aw-contact h2 {
+      margin: 0 0 .8rem; color: var(--aw-green);
+      font-size: clamp(2rem, 5vw, 3.35rem); line-height: 1.08;
+    }
+    .aw-contact-intro { margin: 0; color: var(--aw-muted); line-height: 1.7; }
+    .aw-contact-grid {
+      display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr);
+      gap: 1.25rem; align-items: start;
+    }
+    .aw-contact-card {
+      padding: clamp(1.25rem, 3vw, 2rem); background: #fff;
+      border: 1px solid #dce8d7; border-radius: 22px;
+      box-shadow: 0 14px 40px rgba(23,75,53,.07);
+    }
+    .aw-contact-card h3 { margin: 0 0 1.1rem; color: var(--aw-green); font-size: 1.35rem; }
+    .aw-contact-links { display: grid; gap: .8rem; }
+    .aw-contact-link {
+      display: flex; gap: .85rem; align-items: center; padding: 1rem;
+      border: 1px solid #e4ece0; border-radius: 14px; color: var(--aw-ink);
+      text-decoration: none; overflow-wrap: anywhere; transition: .2s ease;
+    }
+    .aw-contact-link:hover { border-color: var(--aw-lime); transform: translateY(-2px); }
+    .aw-contact-icon {
+      display: grid; flex: 0 0 42px; width: 42px; height: 42px; place-items: center;
+      border-radius: 12px; color: #fff; background: var(--aw-green); font-size: 1.15rem;
+    }
+    .aw-contact-link strong { display: block; margin-bottom: .18rem; font-size: .9rem; }
+    .aw-contact-link small { color: var(--aw-muted); font-size: .86rem; }
+    .aw-form { display: grid; gap: .9rem; }
+    .aw-form label { display: grid; gap: .4rem; color: var(--aw-ink); font-size: .88rem; font-weight: 700; }
+    .aw-form input, .aw-form select, .aw-form textarea {
+      width: 100%; padding: .85rem .95rem; border: 1px solid #d8e3d4;
+      border-radius: 11px; background: #fbfdf9; color: var(--aw-ink);
+      font: inherit; font-weight: 400;
+    }
+    .aw-form input:focus, .aw-form select:focus, .aw-form textarea:focus {
+      outline: 2px solid var(--aw-lime); border-color: var(--aw-green);
+    }
+    .aw-form textarea { min-height: 120px; resize: vertical; }
+    .aw-submit {
+      display: inline-flex; justify-content: center; align-items: center; gap: .55rem;
+      width: 100%; padding: 1rem 1.2rem; border: 0; border-radius: 12px;
+      background: var(--aw-green); color: #fff; font: inherit; font-weight: 800;
+      cursor: pointer; transition: .2s ease;
+    }
+    .aw-submit:hover { background: #103b29; transform: translateY(-1px); }
+    .aw-contact-note { margin: .8rem 0 0; color: var(--aw-muted); font-size: .78rem; line-height: 1.5; }
+    .aw-location {
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem;
+      align-items: center; margin-top: 1.25rem; padding: 1.15rem 1.35rem;
+      background: var(--aw-green); color: #fff; border-radius: 16px;
+    }
+    .aw-location p { margin: .25rem 0 0; color: #e0ebdf; font-size: .9rem; }
+    .aw-map-link {
+      display: inline-block; padding: .75rem 1rem; border-radius: 10px;
+      background: var(--aw-lime); color: #183126; text-decoration: none; font-weight: 800;
+    }
+    @media (max-width: 760px) { .aw-contact-grid { grid-template-columns: 1fr; } }
+  </style>
+
+  <div class="aw-contact-wrap">
+    <header class="aw-contact-heading">
+      <p class="aw-contact-kicker">Plan your visit</p>
+      <h2 id="aw-contact-title">Let's make your Ado-Awaye adventure happen.</h2>
+      <p class="aw-contact-intro">
+        Have a question about visiting, guided experiences or group trips?
+        Contact the Ado-Waye Tourism team and send us your inquiry.
+      </p>
+    </header>
+
+    <div class="aw-contact-grid">
+      <div class="aw-contact-card">
+        <h3>Talk to our team</h3>
+        <div class="aw-contact-links">
+          <a class="aw-contact-link" href="https://wa.me/2349026848509" target="_blank" rel="noopener">
+            <span class="aw-contact-icon" aria-hidden="true">✆</span>
+            <span><strong>WhatsApp / Phone</strong><small>+234 902 684 8509 · Chat with us</small></span>
+          </a>
+          <a class="aw-contact-link" href="mailto:contact@freelancerjay.store">
+            <span class="aw-contact-icon" aria-hidden="true">✉</span>
+            <span><strong>Business email</strong><small>contact@freelancerjay.store</small></span>
+          </a>
+          <a class="aw-contact-link" href="mailto:adeyemialao10@gmail.com">
+            <span class="aw-contact-icon" aria-hidden="true">✉</span>
+            <span><strong>Alternative email</strong><small>adeyemialao10@gmail.com</small></span>
+          </a>
+        </div>
+        <p class="aw-contact-note">For the quickest response, send your inquiry through WhatsApp.</p>
+      </div>
+
+      <div class="aw-contact-card">
+        <h3>Send an inquiry</h3>
+        <form class="aw-form" id="aw-inquiry-form">
+          <label>Your name
+            <input name="name" autocomplete="name" required placeholder="Enter your name">
+          </label>
+          <label>Email address
+            <input name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+          </label>
+          <label>What are you interested in?
+            <select name="interest" required>
+              <option value="">Select an inquiry type</option>
+              <option>Visiting Iyake Lake</option>
+              <option>Guided tour</option>
+              <option>Group or family visit</option>
+              <option>Travel partnership</option>
+              <option>General information</option>
+            </select>
+          </label>
+          <label>Your message
+            <textarea name="message" required placeholder="Tell us about your planned visit or question..."></textarea>
+          </label>
+          <button class="aw-submit" type="submit">Send inquiry on WhatsApp <span aria-hidden="true">↗</span></button>
+        </form>
+        <p class="aw-contact-note">Submitting opens WhatsApp with your inquiry ready to send. Your message is not sent until you press Send in WhatsApp.</p>
+      </div>
+    </div>
+
+    <div class="aw-location">
+      <div>
+        <strong>Find Ado-Awaye</strong>
+        <p>Ado-Awaye, Iseyin, Oyo State, Nigeria</p>
+      </div>
+      <a class="aw-map-link" href="https://www.google.com/maps/search/?api=1&query=Ado-Awaye%2C+Iseyin%2C+Oyo+State%2C+Nigeria" target="_blank" rel="noopener">Get directions ↗</a>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const form = document.getElementById('aw-inquiry-form');
+      if (!form) return;
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+        if (!form.reportValidity()) return;
+        const data = new FormData(form);
+        const message = [
+          'Hello Ado-Waye Tourism, I would like to make an inquiry.',
+          '',
+          'Name: ' + data.get('name'),
+          'Email: ' + data.get('email'),
+          'Inquiry: ' + data.get('interest'),
+          'Message: ' + data.get('message')
+        ].join('\n');
+        const url = 'https://wa.me/2349026848509?text=' + encodeURIComponent(message);
+        window.open(url, '_blank', 'noopener');
+      });
+    })();
+  </script>
+</section>
 </body>
 </html>
