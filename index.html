@@ -8,13 +8,9 @@
   <title>Discover Ado-Awaye | The Hidden Wonders of Nigeria</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
   <style>
-    :root {
-      --forest:#123c2d; --forest2:#1d5a40; --leaf:#8cab62; --gold:#d8ad61;
-      --cream:#f7f5ed; --ink:#17251d; --muted:#66736a; --white:#fff;
-      --shadow:0 18px 50px rgba(18,60,45,.13);
-    }
+    :root{--forest:#123c2d;--forest2:#1d5a40;--leaf:#8cab62;--gold:#d8ad61;--cream:#f7f5ed;--ink:#17251d;--muted:#66736a;--white:#fff;--shadow:0 18px 50px rgba(18,60,45,.13)}
     *{box-sizing:border-box}
     html{scroll-behavior:smooth}
     body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65}
@@ -23,27 +19,27 @@
     .container{width:min(1160px,calc(100% - 40px));margin:auto}
     .topbar{background:#0b2c21;color:#e8eee8;font-size:.83rem;padding:9px 0}
     .topbar .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-    header{position:sticky;top:0;z-index:20;background:rgba(247,245,237,.95);backdrop-filter:blur(12px);border-bottom:1px solid rgba(18,60,45,.1)}
-    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
-    .brand{display:flex;align-items:center;gap:11px;font-weight:700;color:var(--forest);letter-spacing:.02em}
+    .site-header{position:sticky;top:0;z-index:20;background:rgba(247,245,237,.96);backdrop-filter:blur(12px);border-bottom:1px solid rgba(18,60,45,.1)}
+    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:800;color:var(--forest);letter-spacing:.02em}
     .brand-mark{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--forest);color:#f4d99e;font-size:1.25rem}
     .brand small{display:block;font-size:.68rem;letter-spacing:.16em;color:var(--muted);font-weight:600}
-    .navlinks{display:flex;align-items:center;gap:27px;font-size:.92rem;font-weight:600}
+    .navlinks{display:flex;align-items:center;gap:25px;font-size:.92rem;font-weight:700}
     .navlinks a:hover{color:var(--forest2)}
-    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--gold);color:#1e2a20;padding:12px 20px;border-radius:999px;font-weight:700;transition:.2s;border:0;cursor:pointer}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--gold);color:#1e2a20;padding:12px 20px;border-radius:999px;font-weight:800;transition:.2s;border:0;cursor:pointer}
     .nav-cta:hover,.btn:hover{transform:translateY(-2px);filter:brightness(1.04)}
-    .menu-btn{display:none;background:none;border:0;font-size:1.7rem;color:var(--forest)}
-    .hero{min-height:650px;display:flex;align-items:center;position:relative;color:white;background:linear-gradient(90deg,rgba(5,28,20,.82),rgba(5,28,20,.43) 55%,rgba(5,28,20,.08)),url("images/iyake-lake.jpg") center 48%/cover}
+    .menu-btn{display:none;background:none;border:0;font-size:1.7rem;color:var(--forest);cursor:pointer}
+    .hero{min-height:650px;display:flex;align-items:center;position:relative;color:white;background:linear-gradient(90deg,rgba(5,28,20,.84),rgba(5,28,20,.46) 55%,rgba(5,28,20,.12)),url("images/iyake-lake.jpg") center 48%/cover}
     .hero:after{content:"";position:absolute;inset:auto 0 0;height:110px;background:linear-gradient(transparent,var(--cream))}
     .hero-content{position:relative;z-index:1;padding:100px 0 135px;max-width:760px}
-    .eyebrow{display:inline-flex;gap:9px;align-items:center;color:#f0d69f;text-transform:uppercase;letter-spacing:.18em;font-size:.76rem;font-weight:700}
+    .eyebrow{display:inline-flex;gap:9px;align-items:center;color:#f0d69f;text-transform:uppercase;letter-spacing:.16em;font-size:.76rem;font-weight:800}
     .eyebrow:before{content:"";width:30px;height:1px;background:var(--gold)}
     h1,h2,h3{font-family:"Playfair Display",serif;line-height:1.12;margin:0}
     h1{font-size:clamp(3rem,7vw,6.2rem);margin:20px 0}
     h1 span{color:#e5c17d}
     .hero p{font-size:1.12rem;max-width:620px;color:#f0f2ec}
     .hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
-    .btn-outline{display:inline-flex;align-items:center;justify-content:center;padding:11px 20px;border:1px solid rgba(255,255,255,.75);border-radius:999px;color:white;font-weight:700}
+    .btn-outline{display:inline-flex;align-items:center;justify-content:center;padding:11px 20px;border:1px solid rgba(255,255,255,.8);border-radius:999px;color:white;font-weight:700}
     section{padding:88px 0}
     .section-head{max-width:720px;margin-bottom:36px}
     .section-head .eyebrow{color:var(--forest2)}
@@ -52,7 +48,7 @@
     .intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:center}
     .intro-photo{position:relative}
     .intro-photo img{height:470px;width:100%;object-fit:cover;border-radius:18px;box-shadow:var(--shadow)}
-    .photo-note{position:absolute;bottom:20px;left:-18px;background:var(--gold);padding:16px 20px;border-radius:12px;font-weight:700;color:#243326;box-shadow:var(--shadow)}
+    .photo-note{position:absolute;bottom:20px;left:-18px;background:var(--gold);padding:16px 20px;border-radius:12px;font-weight:800;color:#243326;box-shadow:var(--shadow)}
     .intro-copy h2{font-size:clamp(2.2rem,4vw,3.4rem);color:var(--forest);margin:14px 0 20px}
     .intro-copy p{color:var(--muted)}
     .facts{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:27px}
@@ -65,7 +61,7 @@
     .card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
     .card img{height:245px;width:100%;object-fit:cover}
     .card-body{padding:23px}
-    .card-tag{font-size:.72rem;text-transform:uppercase;letter-spacing:.13em;color:#789052;font-weight:700}
+    .card-tag{font-size:.72rem;text-transform:uppercase;letter-spacing:.13em;color:#789052;font-weight:800}
     .card h3{font-size:1.55rem;color:var(--forest);margin:9px 0}
     .card p{color:var(--muted);font-size:.94rem;margin:0}
     .story{background:var(--forest);color:white;position:relative;overflow:hidden}
@@ -83,20 +79,40 @@
     .visit-panel{background:white;padding:30px;border-radius:18px;box-shadow:var(--shadow)}
     .visit-panel h3{font-size:1.7rem;color:var(--forest);margin-bottom:13px}
     .visit-panel li{margin:10px 0;color:var(--muted)}
-    .contact{background:var(--cream)}
-    .contact-box{background:linear-gradient(120deg,#123c2d,#286344);border-radius:22px;padding:48px;color:white;display:flex;justify-content:space-between;align-items:center;gap:30px}
-    .contact-box h2{font-size:clamp(2rem,4vw,3.2rem);max-width:650px;margin:12px 0}
-    .contact-box p{color:#d8e4db;max-width:620px}
+    .notice{font-size:.82rem;color:#78847a;margin-top:15px}
+    .contact-section{background:linear-gradient(145deg,#f4f8ed 0%,#fff 55%,#e8f1df 100%)}
+    .contact-heading{max-width:700px;margin-bottom:30px}
+    .contact-heading .eyebrow{color:var(--forest2)}
+    .contact-heading h2{font-size:clamp(2.1rem,5vw,3.4rem);color:var(--forest);margin:13px 0}
+    .contact-heading p{color:var(--muted)}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+    .contact-card{padding:clamp(22px,3vw,32px);background:#fff;border:1px solid #dce8d7;border-radius:20px;box-shadow:0 14px 40px rgba(23,75,53,.07)}
+    .contact-card h3{margin:0 0 18px;color:var(--forest);font-size:1.5rem}
+    .contact-links{display:grid;gap:12px}
+    .contact-link{display:flex;gap:13px;align-items:center;padding:15px;border:1px solid #e4ece0;border-radius:14px;overflow-wrap:anywhere;transition:.2s}
+    .contact-link:hover{border-color:var(--leaf);transform:translateY(-2px)}
+    .contact-icon{display:grid;flex:0 0 42px;width:42px;height:42px;place-items:center;border-radius:12px;color:#fff;background:var(--forest);font-size:1.15rem}
+    .contact-link strong{display:block;font-size:.9rem}
+    .contact-link small{color:var(--muted);font-size:.86rem}
+    .contact-note{margin:13px 0 0;color:var(--muted);font-size:.8rem}
+    .inquiry-form{display:grid;gap:13px}
+    .inquiry-form label{display:grid;gap:6px;font-size:.9rem;font-weight:700}
+    .inquiry-form input,.inquiry-form select,.inquiry-form textarea{width:100%;padding:13px 14px;border:1px solid #d8e3d4;border-radius:11px;background:#fbfdf9;color:var(--ink);font:inherit;font-weight:400}
+    .inquiry-form input:focus,.inquiry-form select:focus,.inquiry-form textarea:focus{outline:2px solid var(--leaf);border-color:var(--forest)}
+    .inquiry-form textarea{min-height:115px;resize:vertical}
+    .submit-btn{width:100%;padding:15px 18px;border:0;border-radius:12px;background:var(--forest);color:#fff;font:inherit;font-weight:800;cursor:pointer}
+    .submit-btn:hover{background:#103b29}
+    .location-bar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center;margin-top:22px;padding:19px 22px;background:var(--forest);color:white;border-radius:16px}
+    .location-bar p{margin:4px 0 0;color:#e0ebdf;font-size:.9rem}
+    .map-link{display:inline-block;padding:12px 16px;border-radius:10px;background:#b8d96b;color:#183126;font-weight:800}
     footer{background:#0b2c21;color:#d6e1d8;padding:35px 0}
     .footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
     footer small{color:#aebeb2}
-    .notice{font-size:.82rem;color:#8b968c;margin-top:15px}
     @media(max-width:850px){
       .navlinks{display:none;position:absolute;top:76px;left:0;right:0;background:var(--cream);padding:20px;flex-direction:column;align-items:flex-start;border-bottom:1px solid #ddd}
       .navlinks.open{display:flex}.menu-btn{display:block}.nav-cta{display:none}
-      .intro-grid,.story-grid,.visit-grid{grid-template-columns:1fr;gap:35px}
+      .intro-grid,.story-grid,.visit-grid,.contact-grid{grid-template-columns:1fr;gap:30px}
       .cards{grid-template-columns:1fr 1fr}
-      .contact-box{align-items:flex-start;flex-direction:column}
     }
     @media(max-width:580px){
       .container{width:min(100% - 28px,1160px)}
@@ -109,17 +125,16 @@
       .facts{grid-template-columns:1fr 1fr}
       .gallery-grid{grid-template-columns:1fr;grid-template-rows:250px 180px 180px}
       .gallery-grid img:first-child{grid-row:auto}
-      .contact-box{padding:30px 23px}
     }
   </style>
 </head>
 <body>
   <div class="topbar"><div class="container"><span>📍 Ado-Awaye, Oyo State, Nigeria</span><span>Nature · Heritage · Adventure</span></div></div>
-  <header>
+  <header class="site-header">
     <div class="container nav">
       <a class="brand" href="#home"><span class="brand-mark">✦</span><span>ADO-AWAYE<small>TOURISM & HERITAGE</small></span></a>
       <nav class="navlinks" id="navlinks">
-        <a href="#about">About</a><a href="#attractions">Attractions</a><a href="#stories">Our heritage</a><a href="#gallery">Gallery</a><a href="#visit">Plan a visit</a>
+        <a href="#about">About</a><a href="#attractions">Attractions</a><a href="#stories">Our heritage</a><a href="#gallery">Gallery</a><a href="#visit">Plan a visit</a><a href="#contact">Contact</a>
       </nav>
       <a class="nav-cta" href="#contact">Plan your visit</a>
       <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
@@ -205,25 +220,77 @@
       </div>
     </section>
 
-    <section class="contact" id="contact">
+    <section class="contact-section" id="contact">
       <div class="container">
-        <div class="contact-box">
-          <div><span class="eyebrow">Your journey starts here</span><h2>Come discover the hidden wonders of Ado-Awaye.</h2><p>Interested in visiting, collaborating or sharing the heritage of this remarkable destination? Get in touch with the Ado-Awaye tourism team.</p></div>
-          <a class="btn" id="contactBtn" href="mailto:YOUR-EMAIL@example.com?subject=Ado-Awaye%20tourism%20enquiry">Make an enquiry ↗</a>
+        <div class="contact-heading">
+          <span class="eyebrow">Your journey starts here</span>
+          <h2>Let's make your Ado-Awaye adventure happen.</h2>
+          <p>Interested in visiting, guided experiences, group trips or partnerships? Contact the Ado-Awaye Tourism team and send us your inquiry.</p>
         </div>
-        <p class="notice">Before launch, replace the sample email address in this page with your official tourism contact. You can also add your WhatsApp number and social media links.</p>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3>Talk to our team</h3>
+            <div class="contact-links">
+              <a class="contact-link" href="https://wa.me/2349026848509" target="_blank" rel="noopener">
+                <span class="contact-icon" aria-hidden="true">✆</span>
+                <span><strong>WhatsApp / Phone</strong><small>+234 902 684 8509 · Chat with us</small></span>
+              </a>
+              <a class="contact-link" href="mailto:contact@freelancerjay.store">
+                <span class="contact-icon" aria-hidden="true">✉</span>
+                <span><strong>Business email</strong><small>contact@freelancerjay.store</small></span>
+              </a>
+              <a class="contact-link" href="mailto:adeyemialao10@gmail.com">
+                <span class="contact-icon" aria-hidden="true">✉</span>
+                <span><strong>Alternative email</strong><small>adeyemialao10@gmail.com</small></span>
+              </a>
+            </div>
+            <p class="contact-note">For the quickest response, send your inquiry through WhatsApp.</p>
+          </div>
+
+          <div class="contact-card">
+            <h3>Send an inquiry</h3>
+            <form class="inquiry-form" id="inquiryForm">
+              <label>Your name<input name="name" autocomplete="name" required placeholder="Enter your name"></label>
+              <label>Email address<input name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label>
+              <label>What are you interested in?
+                <select name="interest" required>
+                  <option value="">Select an inquiry type</option>
+                  <option>Visiting Iyake Lake</option>
+                  <option>Guided tour</option>
+                  <option>Group or family visit</option>
+                  <option>Travel partnership</option>
+                  <option>General information</option>
+                </select>
+              </label>
+              <label>Your message<textarea name="message" required placeholder="Tell us about your planned visit or question..."></textarea></label>
+              <button class="submit-btn" type="submit">Send inquiry on WhatsApp ↗</button>
+            </form>
+            <p class="contact-note">This opens WhatsApp with your inquiry ready to send. Your message is not sent until you press Send in WhatsApp.</p>
+          </div>
+        </div>
+        <div class="location-bar">
+          <div><strong>Find Ado-Awaye</strong><p>Ado-Awaye, Iseyin, Oyo State, Nigeria</p></div>
+          <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Ado-Awaye%2C+Iseyin%2C+Oyo+State%2C+Nigeria" target="_blank" rel="noopener">Get directions ↗</a>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer><div class="container footer-row"><a class="brand" href="#home" style="color:white"><span class="brand-mark">✦</span><span>ADO-AWAYE<small style="color:#aebeb2">TOURISM & HERITAGE</small></span></a><small>© <span id="year"></span> Ado-Awaye Tourism. Celebrating nature and heritage in Nigeria.</small><small>Made to share Ado-Awaye with the world.</small></div></footer>
+  <footer>
+    <div class="container footer-row">
+      <a class="brand" href="#home" style="color:white"><span class="brand-mark">✦</span><span>ADO-AWAYE<small style="color:#aebeb2">TOURISM & HERITAGE</small></span></a>
+      <small>© <span id="year"></span> Ado-Awaye Tourism. Celebrating nature and heritage in Nigeria.</small>
+      <small>Made to share Ado-Awaye with the world.</small>
+    </div>
+  </footer>
+
   <script>
     const menuBtn = document.getElementById('menuBtn');
     const navlinks = document.getElementById('navlinks');
     menuBtn.addEventListener('click', () => {
-      const open = navlinks.classList.toggle('open');
-      menuBtn.setAttribute('aria-expanded', String(open));
-      menuBtn.textContent = open ? '×' : '☰';
+      const isOpen = navlinks.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', String(isOpen));
+      menuBtn.textContent = isOpen ? '×' : '☰';
     });
     navlinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
       navlinks.classList.remove('open');
@@ -231,177 +298,22 @@
       menuBtn.textContent = '☰';
     }));
     document.getElementById('year').textContent = new Date().getFullYear();
+
+    document.getElementById('inquiryForm').addEventListener('submit', function(event) {
+      event.preventDefault();
+      if (!this.reportValidity()) return;
+      const data = new FormData(this);
+      const message = [
+        'Hello Ado-Waye Tourism, I would like to make an inquiry.',
+        '',
+        'Name: ' + data.get('name'),
+        'Email: ' + data.get('email'),
+        'Inquiry: ' + data.get('interest'),
+        'Message: ' + data.get('message')
+      ].join('\n');
+      const whatsappUrl = 'https://wa.me/2349026848509?text=' + encodeURIComponent(message);
+      window.open(whatsappUrl, '_blank', 'noopener');
+    });
   </script>
-  <!-- Ado-Waye Tourism: Contact & Inquiry Section
-     Copy this section into your website's index.html before the footer.
-     The inquiry form opens WhatsApp with the visitor's message pre-filled. -->
-<section id="contact" class="aw-contact" aria-labelledby="aw-contact-title">
-  <style>
-    .aw-contact {
-      --aw-green: #174b35;
-      --aw-lime: #b8d96b;
-      --aw-ink: #183126;
-      --aw-muted: #64736a;
-      padding: clamp(3rem, 7vw, 5.5rem) 1.25rem;
-      color: var(--aw-ink);
-      background: linear-gradient(145deg, #f4f8ed 0%, #fff 55%, #e8f1df 100%);
-      font-family: inherit;
-    }
-    .aw-contact * { box-sizing: border-box; }
-    .aw-contact-wrap { max-width: 1100px; margin: 0 auto; }
-    .aw-contact-heading { max-width: 650px; margin-bottom: 2rem; }
-    .aw-contact-kicker {
-      display: inline-block; margin: 0 0 .65rem; color: var(--aw-green);
-      font-size: .78rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase;
-    }
-    .aw-contact h2 {
-      margin: 0 0 .8rem; color: var(--aw-green);
-      font-size: clamp(2rem, 5vw, 3.35rem); line-height: 1.08;
-    }
-    .aw-contact-intro { margin: 0; color: var(--aw-muted); line-height: 1.7; }
-    .aw-contact-grid {
-      display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr);
-      gap: 1.25rem; align-items: start;
-    }
-    .aw-contact-card {
-      padding: clamp(1.25rem, 3vw, 2rem); background: #fff;
-      border: 1px solid #dce8d7; border-radius: 22px;
-      box-shadow: 0 14px 40px rgba(23,75,53,.07);
-    }
-    .aw-contact-card h3 { margin: 0 0 1.1rem; color: var(--aw-green); font-size: 1.35rem; }
-    .aw-contact-links { display: grid; gap: .8rem; }
-    .aw-contact-link {
-      display: flex; gap: .85rem; align-items: center; padding: 1rem;
-      border: 1px solid #e4ece0; border-radius: 14px; color: var(--aw-ink);
-      text-decoration: none; overflow-wrap: anywhere; transition: .2s ease;
-    }
-    .aw-contact-link:hover { border-color: var(--aw-lime); transform: translateY(-2px); }
-    .aw-contact-icon {
-      display: grid; flex: 0 0 42px; width: 42px; height: 42px; place-items: center;
-      border-radius: 12px; color: #fff; background: var(--aw-green); font-size: 1.15rem;
-    }
-    .aw-contact-link strong { display: block; margin-bottom: .18rem; font-size: .9rem; }
-    .aw-contact-link small { color: var(--aw-muted); font-size: .86rem; }
-    .aw-form { display: grid; gap: .9rem; }
-    .aw-form label { display: grid; gap: .4rem; color: var(--aw-ink); font-size: .88rem; font-weight: 700; }
-    .aw-form input, .aw-form select, .aw-form textarea {
-      width: 100%; padding: .85rem .95rem; border: 1px solid #d8e3d4;
-      border-radius: 11px; background: #fbfdf9; color: var(--aw-ink);
-      font: inherit; font-weight: 400;
-    }
-    .aw-form input:focus, .aw-form select:focus, .aw-form textarea:focus {
-      outline: 2px solid var(--aw-lime); border-color: var(--aw-green);
-    }
-    .aw-form textarea { min-height: 120px; resize: vertical; }
-    .aw-submit {
-      display: inline-flex; justify-content: center; align-items: center; gap: .55rem;
-      width: 100%; padding: 1rem 1.2rem; border: 0; border-radius: 12px;
-      background: var(--aw-green); color: #fff; font: inherit; font-weight: 800;
-      cursor: pointer; transition: .2s ease;
-    }
-    .aw-submit:hover { background: #103b29; transform: translateY(-1px); }
-    .aw-contact-note { margin: .8rem 0 0; color: var(--aw-muted); font-size: .78rem; line-height: 1.5; }
-    .aw-location {
-      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem;
-      align-items: center; margin-top: 1.25rem; padding: 1.15rem 1.35rem;
-      background: var(--aw-green); color: #fff; border-radius: 16px;
-    }
-    .aw-location p { margin: .25rem 0 0; color: #e0ebdf; font-size: .9rem; }
-    .aw-map-link {
-      display: inline-block; padding: .75rem 1rem; border-radius: 10px;
-      background: var(--aw-lime); color: #183126; text-decoration: none; font-weight: 800;
-    }
-    @media (max-width: 760px) { .aw-contact-grid { grid-template-columns: 1fr; } }
-  </style>
-
-  <div class="aw-contact-wrap">
-    <header class="aw-contact-heading">
-      <p class="aw-contact-kicker">Plan your visit</p>
-      <h2 id="aw-contact-title">Let's make your Ado-Awaye adventure happen.</h2>
-      <p class="aw-contact-intro">
-        Have a question about visiting, guided experiences or group trips?
-        Contact the Ado-Waye Tourism team and send us your inquiry.
-      </p>
-    </header>
-
-    <div class="aw-contact-grid">
-      <div class="aw-contact-card">
-        <h3>Talk to our team</h3>
-        <div class="aw-contact-links">
-          <a class="aw-contact-link" href="https://wa.me/2349026848509" target="_blank" rel="noopener">
-            <span class="aw-contact-icon" aria-hidden="true">✆</span>
-            <span><strong>WhatsApp / Phone</strong><small>+234 902 684 8509 · Chat with us</small></span>
-          </a>
-          <a class="aw-contact-link" href="mailto:contact@freelancerjay.store">
-            <span class="aw-contact-icon" aria-hidden="true">✉</span>
-            <span><strong>Business email</strong><small>contact@freelancerjay.store</small></span>
-          </a>
-          <a class="aw-contact-link" href="mailto:adeyemialao10@gmail.com">
-            <span class="aw-contact-icon" aria-hidden="true">✉</span>
-            <span><strong>Alternative email</strong><small>adeyemialao10@gmail.com</small></span>
-          </a>
-        </div>
-        <p class="aw-contact-note">For the quickest response, send your inquiry through WhatsApp.</p>
-      </div>
-
-      <div class="aw-contact-card">
-        <h3>Send an inquiry</h3>
-        <form class="aw-form" id="aw-inquiry-form">
-          <label>Your name
-            <input name="name" autocomplete="name" required placeholder="Enter your name">
-          </label>
-          <label>Email address
-            <input name="email" type="email" autocomplete="email" required placeholder="you@example.com">
-          </label>
-          <label>What are you interested in?
-            <select name="interest" required>
-              <option value="">Select an inquiry type</option>
-              <option>Visiting Iyake Lake</option>
-              <option>Guided tour</option>
-              <option>Group or family visit</option>
-              <option>Travel partnership</option>
-              <option>General information</option>
-            </select>
-          </label>
-          <label>Your message
-            <textarea name="message" required placeholder="Tell us about your planned visit or question..."></textarea>
-          </label>
-          <button class="aw-submit" type="submit">Send inquiry on WhatsApp <span aria-hidden="true">↗</span></button>
-        </form>
-        <p class="aw-contact-note">Submitting opens WhatsApp with your inquiry ready to send. Your message is not sent until you press Send in WhatsApp.</p>
-      </div>
-    </div>
-
-    <div class="aw-location">
-      <div>
-        <strong>Find Ado-Awaye</strong>
-        <p>Ado-Awaye, Iseyin, Oyo State, Nigeria</p>
-      </div>
-      <a class="aw-map-link" href="https://www.google.com/maps/search/?api=1&query=Ado-Awaye%2C+Iseyin%2C+Oyo+State%2C+Nigeria" target="_blank" rel="noopener">Get directions ↗</a>
-    </div>
-  </div>
-
-  <script>
-    (function () {
-      const form = document.getElementById('aw-inquiry-form');
-      if (!form) return;
-      form.addEventListener('submit', function (event) {
-        event.preventDefault();
-        if (!form.reportValidity()) return;
-        const data = new FormData(form);
-        const message = [
-          'Hello Ado-Waye Tourism, I would like to make an inquiry.',
-          '',
-          'Name: ' + data.get('name'),
-          'Email: ' + data.get('email'),
-          'Inquiry: ' + data.get('interest'),
-          'Message: ' + data.get('message')
-        ].join('\n');
-        const url = 'https://wa.me/2349026848509?text=' + encodeURIComponent(message);
-        window.open(url, '_blank', 'noopener');
-      });
-    })();
-  </script>
-</section>
 </body>
 </html>
