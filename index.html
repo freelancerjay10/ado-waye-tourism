@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover Ado-Awaye, Oyo State, Nigeria — explore Iyake Lake, Oke Ado Mountain, the Elephant Tree and Yoruba cultural heritage.">
+  <meta name="theme-color" content="#123c2d">
+  <title>Discover Ado-Awaye | The Hidden Wonders of Nigeria</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --forest:#123c2d; --forest2:#1d5a40; --leaf:#8cab62; --gold:#d8ad61;
+      --cream:#f7f5ed; --ink:#17251d; --muted:#66736a; --white:#fff;
+      --shadow:0 18px 50px rgba(18,60,45,.13);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}
+    img{display:block;max-width:100%}
+    .container{width:min(1160px,calc(100% - 40px));margin:auto}
+    .topbar{background:#0b2c21;color:#e8eee8;font-size:.83rem;padding:9px 0}
+    .topbar .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    header{position:sticky;top:0;z-index:20;background:rgba(247,245,237,.95);backdrop-filter:blur(12px);border-bottom:1px solid rgba(18,60,45,.1)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:700;color:var(--forest);letter-spacing:.02em}
+    .brand-mark{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--forest);color:#f4d99e;font-size:1.25rem}
+    .brand small{display:block;font-size:.68rem;letter-spacing:.16em;color:var(--muted);font-weight:600}
+    .navlinks{display:flex;align-items:center;gap:27px;font-size:.92rem;font-weight:600}
+    .navlinks a:hover{color:var(--forest2)}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--gold);color:#1e2a20;padding:12px 20px;border-radius:999px;font-weight:700;transition:.2s;border:0;cursor:pointer}
+    .nav-cta:hover,.btn:hover{transform:translateY(-2px);filter:brightness(1.04)}
+    .menu-btn{display:none;background:none;border:0;font-size:1.7rem;color:var(--forest)}
+    .hero{min-height:650px;display:flex;align-items:center;position:relative;color:white;background:linear-gradient(90deg,rgba(5,28,20,.82),rgba(5,28,20,.43) 55%,rgba(5,28,20,.08)),url("images/iyake-lake.jpg") center 48%/cover}
+    .hero:after{content:"";position:absolute;inset:auto 0 0;height:110px;background:linear-gradient(transparent,var(--cream))}
+    .hero-content{position:relative;z-index:1;padding:100px 0 135px;max-width:760px}
+    .eyebrow{display:inline-flex;gap:9px;align-items:center;color:#f0d69f;text-transform:uppercase;letter-spacing:.18em;font-size:.76rem;font-weight:700}
+    .eyebrow:before{content:"";width:30px;height:1px;background:var(--gold)}
+    h1,h2,h3{font-family:"Playfair Display",serif;line-height:1.12;margin:0}
+    h1{font-size:clamp(3rem,7vw,6.2rem);margin:20px 0}
+    h1 span{color:#e5c17d}
+    .hero p{font-size:1.12rem;max-width:620px;color:#f0f2ec}
+    .hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+    .btn-outline{display:inline-flex;align-items:center;justify-content:center;padding:11px 20px;border:1px solid rgba(255,255,255,.75);border-radius:999px;color:white;font-weight:700}
+    section{padding:88px 0}
+    .section-head{max-width:720px;margin-bottom:36px}
+    .section-head .eyebrow{color:var(--forest2)}
+    .section-head h2{font-size:clamp(2.2rem,4vw,3.5rem);color:var(--forest);margin:13px 0}
+    .section-head p{color:var(--muted);margin:0}
+    .intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:center}
+    .intro-photo{position:relative}
+    .intro-photo img{height:470px;width:100%;object-fit:cover;border-radius:18px;box-shadow:var(--shadow)}
+    .photo-note{position:absolute;bottom:20px;left:-18px;background:var(--gold);padding:16px 20px;border-radius:12px;font-weight:700;color:#243326;box-shadow:var(--shadow)}
+    .intro-copy h2{font-size:clamp(2.2rem,4vw,3.4rem);color:var(--forest);margin:14px 0 20px}
+    .intro-copy p{color:var(--muted)}
+    .facts{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:27px}
+    .fact{background:white;border:1px solid #e8e7dd;padding:16px;border-radius:12px}
+    .fact strong{display:block;color:var(--forest);font-size:1.15rem}
+    .fact span{font-size:.85rem;color:var(--muted)}
+    .attractions{background:#edf0e7}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .card{background:white;border-radius:17px;overflow:hidden;box-shadow:0 8px 30px rgba(18,60,45,.07);transition:.25s}
+    .card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+    .card img{height:245px;width:100%;object-fit:cover}
+    .card-body{padding:23px}
+    .card-tag{font-size:.72rem;text-transform:uppercase;letter-spacing:.13em;color:#789052;font-weight:700}
+    .card h3{font-size:1.55rem;color:var(--forest);margin:9px 0}
+    .card p{color:var(--muted);font-size:.94rem;margin:0}
+    .story{background:var(--forest);color:white;position:relative;overflow:hidden}
+    .story:before{content:"";position:absolute;width:420px;height:420px;border:1px solid rgba(255,255,255,.1);border-radius:50%;right:-120px;top:-160px}
+    .story-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;position:relative}
+    .story h2{font-size:clamp(2.3rem,4vw,3.5rem);margin:13px 0;color:#f4e8ce}
+    .story p{color:#d5e0d8}
+    .story .eyebrow{color:#e5c17d}
+    .story-quote{font-family:"Playfair Display",serif;font-size:1.45rem;color:#f0d69f;border-left:3px solid var(--gold);padding-left:22px;margin:26px 0}
+    .gallery-grid{display:grid;grid-template-columns:1.2fr .8fr;grid-template-rows:220px 220px;gap:16px}
+    .gallery-grid img{width:100%;height:100%;object-fit:cover;border-radius:14px}
+    .gallery-grid img:first-child{grid-row:span 2}
+    .visit{background:#e8ede3}
+    .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:start}
+    .visit-panel{background:white;padding:30px;border-radius:18px;box-shadow:var(--shadow)}
+    .visit-panel h3{font-size:1.7rem;color:var(--forest);margin-bottom:13px}
+    .visit-panel li{margin:10px 0;color:var(--muted)}
+    .contact{background:var(--cream)}
+    .contact-box{background:linear-gradient(120deg,#123c2d,#286344);border-radius:22px;padding:48px;color:white;display:flex;justify-content:space-between;align-items:center;gap:30px}
+    .contact-box h2{font-size:clamp(2rem,4vw,3.2rem);max-width:650px;margin:12px 0}
+    .contact-box p{color:#d8e4db;max-width:620px}
+    footer{background:#0b2c21;color:#d6e1d8;padding:35px 0}
+    .footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+    footer small{color:#aebeb2}
+    .notice{font-size:.82rem;color:#8b968c;margin-top:15px}
+    @media(max-width:850px){
+      .navlinks{display:none;position:absolute;top:76px;left:0;right:0;background:var(--cream);padding:20px;flex-direction:column;align-items:flex-start;border-bottom:1px solid #ddd}
+      .navlinks.open{display:flex}.menu-btn{display:block}.nav-cta{display:none}
+      .intro-grid,.story-grid,.visit-grid{grid-template-columns:1fr;gap:35px}
+      .cards{grid-template-columns:1fr 1fr}
+      .contact-box{align-items:flex-start;flex-direction:column}
+    }
+    @media(max-width:580px){
+      .container{width:min(100% - 28px,1160px)}
+      .hero{min-height:620px;background-position:58% center}
+      .hero-content{padding:80px 0 125px}
+      section{padding:65px 0}
+      .cards{grid-template-columns:1fr}
+      .intro-photo img{height:340px}
+      .photo-note{left:10px}
+      .facts{grid-template-columns:1fr 1fr}
+      .gallery-grid{grid-template-columns:1fr;grid-template-rows:250px 180px 180px}
+      .gallery-grid img:first-child{grid-row:auto}
+      .contact-box{padding:30px 23px}
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="container"><span>📍 Ado-Awaye, Oyo State, Nigeria</span><span>Nature · Heritage · Adventure</span></div></div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home"><span class="brand-mark">✦</span><span>ADO-AWAYE<small>TOURISM & HERITAGE</small></span></a>
+      <nav class="navlinks" id="navlinks">
+        <a href="#about">About</a><a href="#attractions">Attractions</a><a href="#stories">Our heritage</a><a href="#gallery">Gallery</a><a href="#visit">Plan a visit</a>
+      </nav>
+      <a class="nav-cta" href="#contact">Plan your visit</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <span class="eyebrow">A remarkable destination in southwestern Nigeria</span>
+        <h1>Discover the<br><span>Wonders of</span><br>Ado-Awaye.</h1>
+        <p>Climb into a world of extraordinary landscapes, the mysterious waters of Iyake Lake and living Yoruba heritage atop Oke Ado Mountain.</p>
+        <div class="hero-actions"><a class="btn" href="#attractions">Explore the mountain ↗</a><a class="btn-outline" href="#stories">Discover the stories</a></div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container intro-grid">
+        <div class="intro-photo">
+          <img src="images/iyake-lake.jpg" alt="Iyake Lake nestled among the rocks on Oke Ado Mountain">
+          <div class="photo-note">The remarkable Iyake Lake</div>
+        </div>
+        <div class="intro-copy">
+          <span class="eyebrow">Welcome to Ado-Awaye</span>
+          <h2>Where nature, culture and mystery meet.</h2>
+          <p>Rising above Ado-Awaye in Oyo State, Oke Ado Mountain is home to a remarkable collection of natural features and cultural landmarks. Its best-known attraction, Iyake Lake, rests in a rocky basin high on the mountain.</p>
+          <p>Whether you are drawn by hiking, photography, nature or Yoruba history, Ado-Awaye offers a memorable opportunity to experience a distinctive part of Nigeria.</p>
+          <div class="facts">
+            <div class="fact"><strong>Iyake Lake</strong><span>A natural mountain lake</span></div>
+            <div class="fact"><strong>Oke Ado</strong><span>Mountain adventure</span></div>
+            <div class="fact"><strong>Yoruba heritage</strong><span>Stories and traditions</span></div>
+            <div class="fact"><strong>Oyo State</strong><span>Southwestern Nigeria</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="attractions" id="attractions">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Explore the landmarks</span>
+          <h2>More than a lake. A mountain full of wonders.</h2>
+          <p>Take time to discover the remarkable sights and stories found across Oke Ado Mountain. Visit with a knowledgeable local guide and follow local safety guidance.</p>
+        </div>
+        <div class="cards">
+          <article class="card"><img src="images/iyake-lake.jpg" alt="View of Iyake Lake"><div class="card-body"><span class="card-tag">Natural wonder</span><h3>Iyake Lake</h3><p>A striking natural lake set within a rocky basin high on the mountain, surrounded by local legends and a sense of mystery.</p></div></article>
+          <article class="card"><img src="images/oke-ado-rock.jpg" alt="Large rock formation on Oke Ado Mountain"><div class="card-body"><span class="card-tag">Mountain landmark</span><h3>Oke Ado Rock Formations</h3><p>Explore the sculptural rocks and dramatic terrain that make the mountain a fascinating destination for hikers and photographers.</p></div></article>
+          <article class="card"><img src="images/elephant-tree.jpg" alt="Distinctive Elephant Tree among green forest vegetation"><div class="card-body"><span class="card-tag">Local natural attraction</span><h3>The Elephant Tree</h3><p>A remarkable tree on top of the mountain, known locally as the Elephant Tree because of its unusual, elephant-like shape.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="story" id="stories">
+      <div class="container story-grid">
+        <div><span class="eyebrow">Stories passed through generations</span><h2>A place with stories as deep as its landscape.</h2></div>
+        <div>
+          <p>Iyake Lake is closely connected to the oral traditions of Ado-Awaye. One well-known local legend tells of a woman named Iyake whose story became associated with the lake. Different versions of the tradition are told, reflecting the community's cultural memory and spiritual relationship with the mountain.</p>
+          <div class="story-quote">“To experience Ado-Awaye is to encounter both the beauty of the land and the stories its people have preserved.”</div>
+          <p>These accounts are presented as cultural traditions and folklore, not as scientifically verified explanations. We encourage visitors to learn from local custodians and guides, and to treat sacred places with respect.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="container">
+        <div class="section-head"><span class="eyebrow">See the destination</span><h2>A glimpse of Ado-Awaye.</h2><p>Start exploring through these photographs from the mountain. More visitor photographs, videos and stories will be added as the gallery grows.</p></div>
+        <div class="gallery-grid">
+          <img src="images/iyake-lake.jpg" alt="Iyake Lake on Oke Ado Mountain">
+          <img src="images/elephant-tree.jpg" alt="The Elephant Tree">
+          <img src="images/oke-ado-rock.jpg" alt="Rock formation overlooking the surrounding landscape">
+        </div>
+      </div>
+    </section>
+
+    <section class="visit" id="visit">
+      <div class="container">
+        <div class="section-head"><span class="eyebrow">Make the journey</span><h2>Plan your Ado-Awaye experience.</h2><p>We want every visitor to have a memorable, respectful and safe experience. Contact the local tourism team before travelling to confirm arrangements.</p></div>
+        <div class="visit-grid">
+          <div class="visit-panel"><h3>What to look forward to</h3><ul><li>Guided exploration of Oke Ado Mountain.</li><li>Views of Iyake Lake and distinctive rock formations.</li><li>Local stories, Yoruba heritage and community experiences.</li><li>Photography and nature appreciation.</li></ul></div>
+          <div class="visit-panel"><h3>Travel responsibly</h3><ul><li>Arrange a local guide before your hike.</li><li>Wear suitable footwear and carry drinking water.</li><li>Follow local instructions and respect cultural sites.</li><li>Do not enter the lake or attempt to measure its depth.</li><li>Check weather, access conditions and current visitor arrangements before setting out.</li></ul></div>
+        </div>
+        <p class="notice">Travel details, opening hours, fees, accommodation and transport options should be confirmed locally before publication. This website does not yet process bookings.</p>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <div><span class="eyebrow">Your journey starts here</span><h2>Come discover the hidden wonders of Ado-Awaye.</h2><p>Interested in visiting, collaborating or sharing the heritage of this remarkable destination? Get in touch with the Ado-Awaye tourism team.</p></div>
+          <a class="btn" id="contactBtn" href="mailto:YOUR-EMAIL@example.com?subject=Ado-Awaye%20tourism%20enquiry">Make an enquiry ↗</a>
+        </div>
+        <p class="notice">Before launch, replace the sample email address in this page with your official tourism contact. You can also add your WhatsApp number and social media links.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container footer-row"><a class="brand" href="#home" style="color:white"><span class="brand-mark">✦</span><span>ADO-AWAYE<small style="color:#aebeb2">TOURISM & HERITAGE</small></span></a><small>© <span id="year"></span> Ado-Awaye Tourism. Celebrating nature and heritage in Nigeria.</small><small>Made to share Ado-Awaye with the world.</small></div></footer>
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const navlinks = document.getElementById('navlinks');
+    menuBtn.addEventListener('click', () => {
+      const open = navlinks.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', String(open));
+      menuBtn.textContent = open ? '×' : '☰';
+    });
+    navlinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      navlinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+      menuBtn.textContent = '☰';
+    }));
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
