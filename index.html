@@ -5,7 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Discover Ado-Awaye, Oyo State, Nigeria — explore Iyake Lake, Oke Ado Mountain, the Elephant Tree and Yoruba cultural heritage.">
   <meta name="theme-color" content="#123c2d">
-  <title>Discover Ado-Awaye | The Hidden Wonders of Nigeria</title>
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://freelancerjay10.github.io/ado-waye-tourism/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ado-Awaye Tourism | Discover Iyake Lake, Nature & Yoruba Heritage">
+  <meta property="og:description" content="Explore Iyake Lake, Oke Ado Mountain, the Elephant Tree and the living cultural heritage of Ado-Awaye, Oyo State, Nigeria.">
+  <meta property="og:url" content="https://freelancerjay10.github.io/ado-waye-tourism/">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"TouristAttraction",
+    "name":"Ado-Awaye Tourism",
+    "description":"Nature, mountain scenery and Yoruba cultural heritage around Oke Ado Mountain and Iyake Lake.",
+    "address":{"@type":"PostalAddress","addressLocality":"Ado-Awaye","addressRegion":"Oyo State","addressCountry":"NG"},
+    "url":"https://freelancerjay10.github.io/ado-waye-tourism/"
+  }
+  </script>
+  <title>Ado-Awaye Tourism | Discover Iyake Lake, Nature & Yoruba Heritage</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
@@ -17,6 +34,7 @@
     a{color:inherit;text-decoration:none}
     img{display:block;max-width:100%}
     .container{width:min(1160px,calc(100% - 40px));margin:auto}
+    .skip-link{position:absolute;left:-9999px;top:8px;background:#fff;color:#123c2d;padding:10px 14px;z-index:100;border-radius:8px}.skip-link:focus{left:12px}
     .topbar{background:#0b2c21;color:#e8eee8;font-size:.83rem;padding:9px 0}
     .topbar .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     .site-header{position:sticky;top:0;z-index:20;background:rgba(247,245,237,.96);backdrop-filter:blur(12px);border-bottom:1px solid rgba(18,60,45,.1)}
@@ -75,6 +93,23 @@
     .gallery-grid img{width:100%;height:100%;object-fit:cover;border-radius:14px}
     .gallery-grid img:first-child{grid-row:span 2}
     .visit{background:#e8ede3}
+    .experience-section{background:#fff}
+    .experience-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .experience-card{background:#f5f6ef;border:1px solid #e5e9dd;border-radius:16px;padding:24px}
+    .experience-icon{font-size:1.8rem}
+    .experience-card h3{font-size:1.4rem;color:var(--forest);margin:10px 0}
+    .experience-card p{color:var(--muted);font-size:.94rem;margin:0}
+    .culture-band{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center;background:#f0eadb;border-radius:20px;padding:clamp(24px,4vw,42px);margin-top:32px}
+    .culture-band h3{font-size:1.8rem;color:var(--forest);margin:8px 0 12px}
+    .culture-band p{color:var(--muted)}
+    .faq{background:#fff}
+    .faq-list{display:grid;gap:12px;max-width:900px}
+    .faq-item{background:#f6f7f1;border:1px solid #e5e9dd;border-radius:13px;padding:18px 20px}
+    .faq-item summary{font-weight:800;color:var(--forest);cursor:pointer}
+    .faq-item p{color:var(--muted);margin:12px 0 0}
+    .floating-wa{position:fixed;right:18px;bottom:18px;z-index:30;background:#16834b;color:#fff;padding:13px 18px;border-radius:999px;font-weight:800;box-shadow:0 8px 28px rgba(0,0,0,.2)}
+    .image-caption{font-size:.8rem;color:var(--muted);margin-top:8px}
+    .small-print{font-size:.82rem;color:var(--muted)}
     .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:start}
     .visit-panel{background:white;padding:30px;border-radius:18px;box-shadow:var(--shadow)}
     .visit-panel h3{font-size:1.7rem;color:var(--forest);margin-bottom:13px}
@@ -111,7 +146,8 @@
     @media(max-width:850px){
       .navlinks{display:none;position:absolute;top:76px;left:0;right:0;background:var(--cream);padding:20px;flex-direction:column;align-items:flex-start;border-bottom:1px solid #ddd}
       .navlinks.open{display:flex}.menu-btn{display:block}.nav-cta{display:none}
-      .intro-grid,.story-grid,.visit-grid,.contact-grid{grid-template-columns:1fr;gap:30px}
+      .intro-grid,.story-grid,.visit-grid,.contact-grid,.culture-band{grid-template-columns:1fr;gap:30px}
+      .experience-grid{grid-template-columns:1fr 1fr}
       .cards{grid-template-columns:1fr 1fr}
     }
     @media(max-width:580px){
@@ -120,6 +156,7 @@
       .hero-content{padding:80px 0 125px}
       section{padding:65px 0}
       .cards{grid-template-columns:1fr}
+      .experience-grid{grid-template-columns:1fr}
       .intro-photo img{height:340px}
       .photo-note{left:10px}
       .facts{grid-template-columns:1fr 1fr}
@@ -129,32 +166,33 @@
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
   <div class="topbar"><div class="container"><span>📍 Ado-Awaye, Oyo State, Nigeria</span><span>Nature · Heritage · Adventure</span></div></div>
   <header class="site-header">
     <div class="container nav">
       <a class="brand" href="#home"><span class="brand-mark">✦</span><span>ADO-AWAYE<small>TOURISM & HERITAGE</small></span></a>
       <nav class="navlinks" id="navlinks">
-        <a href="#about">About</a><a href="#attractions">Attractions</a><a href="#stories">Our heritage</a><a href="#gallery">Gallery</a><a href="#visit">Plan a visit</a><a href="#contact">Contact</a>
+        <a href="#about">About</a><a href="#attractions">Attractions</a><a href="#experiences">Experiences</a><a href="#stories">Heritage</a><a href="#gallery">Gallery</a><a href="#visit">Plan a visit</a><a href="#faq">FAQs</a><a href="#contact">Contact</a>
       </nav>
       <a class="nav-cta" href="#contact">Plan your visit</a>
       <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
     </div>
   </header>
 
-  <main>
+  <main id="main-content">
     <section class="hero" id="home">
       <div class="container hero-content">
         <span class="eyebrow">A remarkable destination in southwestern Nigeria</span>
         <h1>Discover the<br><span>Wonders of</span><br>Ado-Awaye.</h1>
-        <p>Climb into a world of extraordinary landscapes, the mysterious waters of Iyake Lake and living Yoruba heritage atop Oke Ado Mountain.</p>
-        <div class="hero-actions"><a class="btn" href="#attractions">Explore the mountain ↗</a><a class="btn-outline" href="#stories">Discover the stories</a></div>
+        <p>Discover the extraordinary landscapes of Oke Ado Mountain, the remarkable waters of Iyake Lake and the living Yoruba heritage of Ado-Awaye, Oyo State, Nigeria.</p>
+        <div class="hero-actions"><a class="btn" href="#attractions">Explore the attractions ↗</a><a class="btn-outline" href="#contact">Plan your visit</a></div>
       </div>
     </section>
 
     <section id="about">
       <div class="container intro-grid">
         <div class="intro-photo">
-          <img src="images/iyake-lake.jpg" alt="Iyake Lake nestled among the rocks on Oke Ado Mountain">
+          <img src="images/iyake-lake.jpg" alt="Iyake Lake nestled among the rocks on Oke Ado Mountain" fetchpriority="high">
           <div class="photo-note">The remarkable Iyake Lake</div>
         </div>
         <div class="intro-copy">
@@ -180,9 +218,26 @@
           <p>Take time to discover the remarkable sights and stories found across Oke Ado Mountain. Visit with a knowledgeable local guide and follow local safety guidance.</p>
         </div>
         <div class="cards">
-          <article class="card"><img src="images/iyake-lake.jpg" alt="View of Iyake Lake"><div class="card-body"><span class="card-tag">Natural wonder</span><h3>Iyake Lake</h3><p>A striking natural lake set within a rocky basin high on the mountain, surrounded by local legends and a sense of mystery.</p></div></article>
-          <article class="card"><img src="images/oke-ado-rock.jpg" alt="Large rock formation on Oke Ado Mountain"><div class="card-body"><span class="card-tag">Mountain landmark</span><h3>Oke Ado Rock Formations</h3><p>Explore the sculptural rocks and dramatic terrain that make the mountain a fascinating destination for hikers and photographers.</p></div></article>
-          <article class="card"><img src="images/elephant-tree.jpg" alt="Distinctive Elephant Tree among green forest vegetation"><div class="card-body"><span class="card-tag">Local natural attraction</span><h3>The Elephant Tree</h3><p>A remarkable tree on top of the mountain, known locally as the Elephant Tree because of its unusual, elephant-like shape.</p></div></article>
+          <article class="card"><img src="images/iyake-lake.jpg" alt="View of Iyake Lake" loading="lazy"><div class="card-body"><span class="card-tag">Natural wonder</span><h3>Iyake Lake</h3><p>A striking natural lake set within a rocky basin high on the mountain, surrounded by local legends and a sense of mystery.</p></div></article>
+          <article class="card"><img src="images/oke-ado-rock.jpg" alt="Large rock formation on Oke Ado Mountain" loading="lazy"><div class="card-body"><span class="card-tag">Mountain landmark</span><h3>Oke Ado Rock Formations</h3><p>Explore the sculptural rocks and dramatic terrain that make the mountain a fascinating destination for hikers and photographers.</p></div></article>
+          <article class="card"><img src="images/elephant-tree.jpg" alt="Distinctive Elephant Tree among green forest vegetation" loading="lazy"><div class="card-body"><span class="card-tag">Local natural attraction</span><h3>The Elephant Tree</h3><p>A remarkable tree on top of the mountain, known locally as the Elephant Tree because of its unusual, elephant-like shape.</p></div></article>
+        </div>
+        <p class="image-caption">Other places of interest, including Isage Rock and the mountain's river and rock scenery, can be explored with local guidance. Ask the tourism team which routes and sites are accessible during your visit.</p>
+      </div>
+    </section>
+
+
+    <section class="experience-section" id="experiences">
+      <div class="container">
+        <div class="section-head"><span class="eyebrow">Find your experience</span><h2>Make your visit your own.</h2><p>Whether you are visiting alone, with family, friends or a travel group, contact the local team to discuss what can be arranged for your preferred date.</p></div>
+        <div class="experience-grid">
+          <article class="experience-card"><div class="experience-icon" aria-hidden="true">⛰️</div><h3>Mountain exploration</h3><p>Discover Oke Ado Mountain, its distinctive rock formations and scenic viewpoints with local guidance.</p></article>
+          <article class="experience-card"><div class="experience-icon" aria-hidden="true">📷</div><h3>Nature & photography</h3><p>Take time to appreciate Iyake Lake, the Elephant Tree and the mountain landscape. Please respect local instructions and protected or sacred places.</p></article>
+          <article class="experience-card"><div class="experience-icon" aria-hidden="true">🥁</div><h3>Culture & heritage</h3><p>Learn about Ado-Awaye's Yoruba heritage, oral traditions and the cultural role of music and the Dundun talking drum.</p></article>
+        </div>
+        <div class="culture-band">
+          <div><span class="eyebrow">Culture lives here</span><h3>Hear the rhythm of Yoruba heritage.</h3><p>The Dundun is a traditional Yoruba talking drum, known for its expressive rhythms and tonal patterns. Cultural experiences should be arranged with local performers and community custodians where available.</p><a class="btn" href="#contact">Ask about cultural experiences</a></div>
+          <div><strong>Interested in a group visit?</strong><p>Tell us your preferred date, group size and the experiences you are interested in. The team can respond with current availability and arrangements.</p><p class="small-print">Activities, guides, performers and access arrangements must be confirmed before travel. No tour price or booking is confirmed by submitting an enquiry.</p></div>
         </div>
       </div>
     </section>
@@ -202,9 +257,9 @@
       <div class="container">
         <div class="section-head"><span class="eyebrow">See the destination</span><h2>A glimpse of Ado-Awaye.</h2><p>Start exploring through these photographs from the mountain. More visitor photographs, videos and stories will be added as the gallery grows.</p></div>
         <div class="gallery-grid">
-          <img src="images/iyake-lake.jpg" alt="Iyake Lake on Oke Ado Mountain">
-          <img src="images/elephant-tree.jpg" alt="The Elephant Tree">
-          <img src="images/oke-ado-rock.jpg" alt="Rock formation overlooking the surrounding landscape">
+          <img src="images/iyake-lake.jpg" alt="Iyake Lake on Oke Ado Mountain" loading="lazy">
+          <img src="images/elephant-tree.jpg" alt="The Elephant Tree" loading="lazy">
+          <img src="images/oke-ado-rock.jpg" alt="Rock formation overlooking the surrounding landscape" loading="lazy">
         </div>
       </div>
     </section>
@@ -215,8 +270,25 @@
         <div class="visit-grid">
           <div class="visit-panel"><h3>What to look forward to</h3><ul><li>Guided exploration of Oke Ado Mountain.</li><li>Views of Iyake Lake and distinctive rock formations.</li><li>Local stories, Yoruba heritage and community experiences.</li><li>Photography and nature appreciation.</li></ul></div>
           <div class="visit-panel"><h3>Travel responsibly</h3><ul><li>Arrange a local guide before your hike.</li><li>Wear suitable footwear and carry drinking water.</li><li>Follow local instructions and respect cultural sites.</li><li>Do not enter the lake or attempt to measure its depth.</li><li>Check weather, access conditions and current visitor arrangements before setting out.</li></ul></div>
+          <div class="visit-panel"><h3>Coming from outside Nigeria?</h3><ul><li>Check current entry and visa requirements with the Nigeria Immigration Service or the Nigerian embassy/consulate responsible for your country.</li><li>Plan your onward transport to Ado-Awaye in advance.</li><li>Confirm accommodation, local transport, guide availability and visit arrangements before departure.</li><li>Keep your travel documents and emergency contacts accessible.</li></ul><p class="small-print">Travel requirements can change. This website is not an immigration or transport service.</p></div>
+          <div class="visit-panel"><h3>Before you set out</h3><ul><li>Ask about current access conditions and any local visitor guidance.</li><li>Confirm the meeting point, guide arrangements and expected duration.</li><li>Bring drinking water, sun protection and suitable walking shoes.</li><li>Carry out all litter and help protect the natural environment.</li></ul></div>
         </div>
-        <p class="notice">Travel details, opening hours, fees, accommodation and transport options should be confirmed locally before publication. This website does not yet process bookings.</p>
+        <p class="notice">Opening hours, admission fees, tour prices, accommodation and transport options are not published here because they have not yet been confirmed. Contact the local team for current information. Sending an enquiry is not a confirmed booking.</p>
+      </div>
+    </section>
+
+
+    <section class="faq" id="faq">
+      <div class="container">
+        <div class="section-head"><span class="eyebrow">Good to know</span><h2>Frequently asked questions.</h2><p>Some visit details depend on local conditions. Please contact the tourism team before making travel plans.</p></div>
+        <div class="faq-list">
+          <details class="faq-item"><summary>Where is Ado-Awaye located?</summary><p>Ado-Awaye is in Iseyin area of Oyo State, southwestern Nigeria. Use the directions link below to open the location in Google Maps.</p></details>
+          <details class="faq-item"><summary>What can I see at Ado-Awaye?</summary><p>Visitors come to explore Iyake Lake, Oke Ado Mountain, the Elephant Tree, rock formations and the area's Yoruba cultural heritage. Ask locally about access to individual sites.</p></details>
+          <details class="faq-item"><summary>Can I book a guided tour through this website?</summary><p>You can send a tour enquiry through the WhatsApp form. The team must confirm guide availability, date, fees and arrangements directly with you. The form does not take payment or confirm a booking.</p></details>
+          <details class="faq-item"><summary>Are entrance fees and opening hours listed?</summary><p>Not yet. Please contact the tourism team for the latest locally confirmed fees, access times and visitor arrangements before travelling.</p></details>
+          <details class="faq-item"><summary>Is the mountain suitable for everyone?</summary><p>Mountain routes may involve uneven, steep or slippery terrain. Ask a local guide about route difficulty and current conditions, and consider your own fitness and mobility before setting out.</p></details>
+          <details class="faq-item"><summary>How do I make an enquiry?</summary><p>Use the contact form or WhatsApp link. Include your preferred date, number of visitors and the experiences you are interested in.</p></details>
+        </div>
       </div>
     </section>
 
@@ -259,10 +331,13 @@
                   <option>Guided tour</option>
                   <option>Group or family visit</option>
                   <option>Travel partnership</option>
+                  <option>Culture and heritage experience</option>
+                  <option>School or educational visit</option>
+                  <option>Photography or media visit</option>
                   <option>General information</option>
                 </select>
               </label>
-              <label>Your message<textarea name="message" required placeholder="Tell us about your planned visit or question..."></textarea></label>
+              <label>Your message<textarea name="message" required placeholder="Include your preferred visit date, number of visitors and any questions..."></textarea></label>
               <button class="submit-btn" type="submit">Send inquiry on WhatsApp ↗</button>
             </form>
             <p class="contact-note">This opens WhatsApp with your inquiry ready to send. Your message is not sent until you press Send in WhatsApp.</p>
@@ -275,6 +350,8 @@
       </div>
     </section>
   </main>
+
+  <a class="floating-wa" href="https://wa.me/2349026848509?text=Hello%20Ado-Awaye%20Tourism%2C%20I%20would%20like%20information%20about%20visiting." target="_blank" rel="noopener" aria-label="Chat with Ado-Awaye Tourism on WhatsApp">WhatsApp us ↗</a>
 
   <footer>
     <div class="container footer-row">
@@ -298,6 +375,11 @@
       menuBtn.textContent = '☰';
     }));
     document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Hide a missing local photo gracefully; upload the matching original image to restore it.
+    document.querySelectorAll('img').forEach((img) => {
+      img.addEventListener('error', () => { img.style.display = 'none'; }, { once: true });
+    });
 
     document.getElementById('inquiryForm').addEventListener('submit', function(event) {
       event.preventDefault();
