@@ -30,6 +30,14 @@ footer{background:#0b2c21;color:#d6e1d8;padding:30px 0}footer small{color:#aebeb
 @media(max-width:980px){.navlinks{gap:10px;font-size:.77rem}.nav-cta{display:none}}
 @media(max-width:850px){.navlinks{display:none;position:absolute;top:76px;left:0;right:0;background:var(--cream);padding:20px;flex-direction:column;align-items:flex-start;border-bottom:1px solid #ddd}.navlinks.open{display:flex}.menu-btn{display:block}.intro-grid,.story-grid,.visit-grid,.contact-grid{grid-template-columns:1fr;gap:26px}.cards{grid-template-columns:1fr 1fr}}
 @media(max-width:580px){.container{width:calc(100% - 28px)}.hero{min-height:600px;background-position:58% center}.hero-content{padding:75px 0 115px}section{padding:60px 0}.cards{grid-template-columns:1fr}.intro-photo img{height:330px}.photo-note{left:9px}.gallery-grid{grid-template-columns:1fr;grid-template-rows:240px 180px 180px 180px 180px}.gallery-grid img:first-child{grid-row:auto}.topbar{font-size:.72rem}}
+
+/* Prominent WhatsApp visitor enquiry strip */
+.whatsapp-strip{background:#103b2b;color:#fff;padding:48px 20px;text-align:center}
+.whatsapp-strip h2{font-size:clamp(1.8rem,4vw,2.6rem);margin:0 0 10px;color:#fff}
+.whatsapp-strip p{max-width:680px;margin:0 auto 22px;color:#e0ebe3}
+.whatsapp-strip .whatsapp-cta{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:15px 25px;border-radius:999px;background:#25d366;color:#073b20;font-weight:800}
+.whatsapp-strip .whatsapp-cta:hover{filter:brightness(1.05);transform:translateY(-2px)}
+
 </style>
 </head>
 <body>
@@ -58,6 +66,17 @@ footer{background:#0b2c21;color:#d6e1d8;padding:30px 0}footer small{color:#aebeb
 <div class="contact-card"><h3>Talk to our team</h3><div class="contact-links"><a class="contact-link" href="https://wa.me/2349026848509" target="_blank" rel="noopener"><span class="contact-icon">✆</span><span><strong>WhatsApp / Phone</strong><small>+234 902 684 8509 · Chat with us</small></span></a><a class="contact-link" href="mailto:contact@freelancerjay.store"><span class="contact-icon">✉</span><span><strong>Business email</strong><small>contact@freelancerjay.store</small></span></a><a class="contact-link" href="mailto:adeyemialao10@gmail.com"><span class="contact-icon">✉</span><span><strong>Alternative email</strong><small>adeyemialao10@gmail.com</small></span></a></div><p class="contact-note">For the quickest response, send your inquiry through WhatsApp.</p></div>
 <div class="contact-card"><h3>Send a visit inquiry</h3><form class="inquiry-form" id="inquiryForm"><label>Your name<input name="name" autocomplete="name" required placeholder="Enter your name"></label><label>Email address<input name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label><label>What are you interested in?<select name="interest" required><option value="">Select an inquiry type</option><option>Visiting Iyake Lake</option><option>Guided mountain tour</option><option>Group or family visit</option><option>Cultural experience</option><option>Travel partnership</option><option>General information</option></select></label><label>Your message<textarea name="message" required placeholder="Tell us about your planned visit or question..."></textarea></label><button class="submit-btn" type="submit">Send inquiry on WhatsApp ↗</button></form><p class="contact-note">Your inquiry opens in WhatsApp. It is sent only when you press Send there.</p></div>
 </div><div class="location-bar"><div><strong>Find Ado-Awaye</strong><p>Ado-Awaye, Iseyin, Oyo State, Nigeria</p></div><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Ado-Awaye%2C+Iseyin%2C+Oyo%20State%2C%20Nigeria" target="_blank" rel="noopener">Get directions ↗</a></div></div></section>
+
+<section class="whatsapp-strip" id="whatsapp">
+  <div class="container">
+    <h2>Have questions? Chat with us on WhatsApp.</h2>
+    <p>Planning a visit to Iyake Lake, interested in a guided mountain tour, or arranging a group trip? Send the Ado-Awaye Tourism team a message and ask about current visitor arrangements.</p>
+    <a class="whatsapp-cta" href="https://wa.me/2349026848509" target="_blank" rel="noopener">
+      <span aria-hidden="true">✆</span> Chat with us on WhatsApp
+    </a>
+  </div>
+</section>
+
 </main>
 <footer><div class="container footer-row"><a class="brand" href="#home" style="color:white"><span class="brand-mark">✦</span><span>ADO-AWAYE<small style="color:#aebeb2">TOURISM & HERITAGE</small></span></a><small>© <span id="year"></span> Ado-Awaye Tourism. Celebrating nature and heritage in Nigeria.</small><small>Made to share Ado-Awaye with the world.</small></div></footer>
 <script>
