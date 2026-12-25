@@ -4,7 +4,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Discover Iyake Lake, Isage Rock, Elephant Tree and the cultural heritage of Ado-Awaye, Oyo State, Nigeria.">
+
+<meta name="description" content="Discover Iyake Lake, Isage Rock, Elephant Tree, Yoruba cultural entertainment and the heritage of Ado-Awaye, Iseyin LGA, Oyo State, Nigeria.">
+
+<meta name="keywords" content="Ado-Awaye Tourism, Iyake Lake, Oyo State Tourism, Yoruba Culture, Nigeria Tourism">
+
 <title>Ado-Awaye Tourism | Discover Nigeria</title>
 
 <style>
@@ -102,6 +106,7 @@ nav a:hover {
 
 section {
   padding: 70px 7%;
+  scroll-margin-top: 85px;
 }
 
 .section-title {
@@ -201,6 +206,81 @@ section {
   margin: 15px auto;
 }
 
+/* CULTURAL EXPERIENCE SECTION */
+
+.cultural-section {
+  background: linear-gradient(145deg, #14271e, #203b2b);
+}
+
+.cultural-poster {
+  max-width: 1050px;
+  margin: 0 auto 38px;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid #8c7139;
+  box-shadow: 0 12px 35px rgba(0,0,0,.35);
+}
+
+.cultural-poster img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.cultural-intro {
+  max-width: 900px;
+  margin: 0 auto 35px;
+  text-align: center;
+  color: #eee;
+}
+
+.cultural-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  max-width: 1150px;
+  margin: auto;
+}
+
+.cultural-card {
+  background: #263d2e;
+  padding: 25px 20px;
+  text-align: center;
+  border: 1px solid #526b4d;
+  border-radius: 12px;
+}
+
+.cultural-card .culture-icon {
+  font-size: 40px;
+  margin-bottom: 12px;
+}
+
+.cultural-card h3 {
+  color: #e8bd62;
+  margin-bottom: 10px;
+  font-size: 19px;
+}
+
+.cultural-card p {
+  font-size: 14px;
+  color: #e3e3e3;
+}
+
+.cultural-note {
+  max-width: 850px;
+  margin: 35px auto 0;
+  padding: 23px;
+  background: rgba(214,170,72,.12);
+  border: 1px solid #9a793b;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.cultural-note h3 {
+  color: #e8bd62;
+  margin-bottom: 10px;
+}
+
 .cta {
   background: linear-gradient(120deg, #183c2b, #315d37);
   text-align: center;
@@ -256,7 +336,8 @@ footer {
   font-size: 13px;
 }
 
-/* FIXED WHATSAPP BUTTON ON THE RIGHT */
+/* WHATSAPP BUTTON */
+
 .whatsapp-float {
   position: fixed;
   right: 18px;
@@ -324,24 +405,31 @@ footer {
     <a href="#attractions">Attractions</a>
     <a href="#mystery">Iyake Lake</a>
     <a href="#heritage">Heritage</a>
+    <a href="#culture">Culture</a>
     <a href="#contact">Contact</a>
   </nav>
 </header>
 
 <main>
 
+<!-- HERO -->
+
 <section class="hero" id="home">
   <div class="hero-content">
     <h1>Discover the Mystical Beauty of Ado-Awaye</h1>
+
     <p>
       Journey into the extraordinary world of Iyake Lake,
       ancient mountains, fascinating natural wonders and
       the rich cultural heritage of southwestern Nigeria.
     </p>
+
     <a class="btn" href="#attractions">Explore Ado-Awaye</a>
     <a class="btn" href="#contact">Plan Your Visit</a>
   </div>
 </section>
+
+<!-- INTRODUCTION -->
 
 <section>
   <div class="section-title">
@@ -369,7 +457,10 @@ footer {
   </div>
 </section>
 
+<!-- NATURAL ATTRACTIONS -->
+
 <section class="dark-section" id="attractions">
+
   <div class="section-title">
     <h2>Explore Our Natural Attractions</h2>
     <p>Discover the remarkable sights of Ado-Awaye.</p>
@@ -381,6 +472,7 @@ footer {
       <img src="images/iyake-lake.jpg"
            alt="Iyake Lake in Ado-Awaye"
            loading="lazy">
+
       <div class="card-content">
         <h3>Iyake Suspended Lake</h3>
         <p>
@@ -395,6 +487,7 @@ footer {
       <img src="images/isage-rock.jpg"
            alt="Isage Rock at Ado-Awaye"
            loading="lazy">
+
       <div class="card-content">
         <h3>Isage Rock</h3>
         <p>
@@ -409,6 +502,7 @@ footer {
       <img src="images/elephant-tree.jpg"
            alt="Elephant Tree at Oke Ado"
            loading="lazy">
+
       <div class="card-content">
         <h3>The Elephant Tree</h3>
         <p>
@@ -423,6 +517,7 @@ footer {
       <img src="images/mysterious-elders-foot.jpg"
            alt="Mysterious Elders Foot"
            loading="lazy">
+
       <div class="card-content">
         <h3>The Mysterious Elders' Foot</h3>
         <p>
@@ -435,7 +530,10 @@ footer {
   </div>
 </section>
 
+<!-- IYAKE LAKE COMPARISON -->
+
 <section id="mystery">
+
   <div class="section-title">
     <h2>The Mystery of the Hanging Lake</h2>
     <p>A fascinating look at remarkable mountain lakes.</p>
@@ -447,7 +545,9 @@ footer {
       <img src="images/iyake-lake.jpg"
            alt="Iyake Lake Nigeria"
            loading="lazy">
+
       <h3>Iyake Lake – Nigeria</h3>
+
       <p>
         A remarkable lake high within the Oke Ado mountain
         landscape, treasured in local history and tradition.
@@ -458,7 +558,9 @@ footer {
       <img src="images/iyake-hanging-lake-comparison.png"
            alt="Iyake Lake and Colorado Hanging Lake comparison"
            loading="lazy">
+
       <h3>Hanging Lake Comparison</h3>
+
       <p>
         A visual introduction to remarkable mountain lakes,
         including the famous Hanging Lake in Colorado.
@@ -475,15 +577,20 @@ footer {
       of the Ado-Awaye landscape.
     </p>
   </div>
+
 </section>
 
+<!-- HISTORY AND HERITAGE -->
+
 <section class="dark-section" id="heritage">
+
   <div class="section-title">
     <h2>History, Culture and Heritage</h2>
     <p>Discover the living heritage of Ado-Awaye.</p>
   </div>
 
   <div class="culture">
+
     <p>
       Ado-Awaye is more than a beautiful tourist destination.
       It is a community with a rich cultural identity, history
@@ -500,10 +607,137 @@ footer {
       Come for the scenery. Stay for the stories.
       Leave with unforgettable memories.
     </p>
+
   </div>
 </section>
 
+<!-- NEW CULTURAL EXPERIENCE SECTION -->
+
+<section class="cultural-section" id="culture">
+
+  <div class="section-title">
+    <h2>Experience Ado-Awaye Culture</h2>
+    <p>Music, Dance, Heritage and Gentle Entertainment.</p>
+  </div>
+
+  <div class="cultural-intro">
+
+    <p>
+      Beyond the breathtaking landscapes of Ado-Awaye,
+      discover the warmth and beauty of Yoruba culture.
+    </p>
+
+    <p>
+      Visitors can enjoy gentle traditional entertainment
+      featuring the melodious Dundun talking drums,
+      rhythmic Bata performances, graceful cultural dances
+      and beautiful Yoruba traditional attire.
+    </p>
+
+    <p>
+      Experience the sounds, colours and traditions that
+      make our cultural heritage special.
+    </p>
+
+  </div>
+
+  <!-- CULTURAL POSTER -->
+
+  <div class="cultural-poster">
+
+    <img
+      src="images/ado-waye-cultural-experience.png"
+      alt="Experience Ado-Awaye Culture featuring Dundun drums, Bata drums, Yoruba traditional dance and attire"
+      loading="lazy">
+
+  </div>
+
+  <!-- CULTURAL ACTIVITIES -->
+
+  <div class="cultural-gallery">
+
+    <article class="cultural-card">
+      <div class="culture-icon">🥁</div>
+
+      <h3>Dundun Talking Drums</h3>
+
+      <p>
+        Enjoy the expressive sounds of the traditional
+        Yoruba talking drum, where rhythm communicates
+        stories, celebration and cultural identity.
+      </p>
+    </article>
+
+    <article class="cultural-card">
+      <div class="culture-icon">🪘</div>
+
+      <h3>Bata Drum Performance</h3>
+
+      <p>
+        Experience the energetic and distinctive rhythms
+        of traditional Bata drumming, an important part
+        of Yoruba musical heritage.
+      </p>
+    </article>
+
+    <article class="cultural-card">
+      <div class="culture-icon">💃</div>
+
+      <h3>Traditional Yoruba Dance</h3>
+
+      <p>
+        Enjoy graceful movements, colourful performances
+        and traditional dance celebrating the beauty
+        of Yoruba culture.
+      </p>
+    </article>
+
+    <article class="cultural-card">
+      <div class="culture-icon">👑</div>
+
+      <h3>Traditional Yoruba Attire</h3>
+
+      <p>
+        Discover beautiful traditional clothing, beads
+        and cultural accessories, with opportunities
+        for memorable photographs.
+      </p>
+    </article>
+
+  </div>
+
+  <!-- ENTERTAINMENT BOOKING -->
+
+  <div class="cultural-note">
+
+    <h3>Make Your Visit More Memorable</h3>
+
+    <p>
+      Cultural entertainment can be arranged on request
+      for interested visitors, families, tour groups
+      and special occasions.
+    </p>
+
+    <p>
+      Contact our tourism team ahead of your visit
+      to discuss cultural performances and arrangements.
+    </p>
+
+    <a class="btn"
+       href="https://wa.me/2349026848509?text=Hello%2C%20I%20am%20interested%20in%20arranging%20traditional%20Yoruba%20cultural%20entertainment%20for%20my%20Ado-Awaye%20visit."
+       target="_blank"
+       rel="noopener">
+      Arrange Cultural Entertainment
+    </a>
+
+  </div>
+
+</section>
+
+<!-- CONTACT -->
+
 <section class="cta" id="contact">
+
   <div class="section-title">
     <h2>Plan Your Ado-Awaye Adventure</h2>
     <p>We are ready to help you discover Ado-Awaye.</p>
@@ -511,49 +745,66 @@ footer {
 
   <p>
     Contact our tourism team for visitor enquiries,
-    trip information and partnership opportunities.
+    trip information, cultural entertainment
+    and partnership opportunities.
   </p>
 
   <div class="contact-grid">
 
     <div class="contact-card">
+
       <div class="contact-icon">💬</div>
+
       <h3>WhatsApp Enquiries</h3>
+
       <p>
         <a href="https://wa.me/2349026848509?text=Hello%2C%20I%20am%20interested%20in%20visiting%20Ado-Awaye."
-           target="_blank" rel="noopener">
+           target="_blank"
+           rel="noopener">
           +234 902 684 8509
         </a>
       </p>
+
       <p style="margin-top:12px">
         Chat directly with our tourism team.
       </p>
+
     </div>
 
     <div class="contact-card">
+
       <div class="contact-icon">✉️</div>
+
       <h3>Business Email</h3>
+
       <p>
         <a href="mailto:contact@freelancerjay.store">
           contact@freelancerjay.store
         </a>
       </p>
+
       <p style="margin-top:12px">
         For official enquiries and partnerships.
       </p>
+
     </div>
 
     <div class="contact-card">
+
       <div class="contact-icon">📧</div>
+
       <h3>Alternative Email</h3>
+
       <p>
         <a href="mailto:adeyemialao10@gmail.com">
           adeyemialao10@gmail.com
         </a>
       </p>
+
       <p style="margin-top:12px">
         For general visitor enquiries.
       </p>
+
     </div>
 
   </div>
@@ -565,23 +816,33 @@ footer {
 
   <a class="btn"
      href="https://wa.me/2349026848509?text=Hello%2C%20I%20would%20like%20tourism%20information%20about%20Ado-Awaye."
-     target="_blank" rel="noopener">
+     target="_blank"
+     rel="noopener">
     Send a Tourism Enquiry
   </a>
+
 </section>
 
 </main>
 
+<!-- FOOTER -->
+
 <footer>
+
   <p>© 2026 Ado-Awaye Tourism. All rights reserved.</p>
+
   <p>Explore Nature | Discover Heritage | Experience Ado-Awaye</p>
-  <p>Oyo State, Nigeria</p>
+
+  <p>Ado-Awaye, Iseyin LGA, Oyo State, Nigeria.</p>
+
   <p style="margin-top:10px">
     Business: contact@freelancerjay.store
   </p>
+
 </footer>
 
 <!-- FLOATING WHATSAPP BUTTON -->
+
 <a href="https://wa.me/2349026848509?text=Hello%2C%20I%20am%20interested%20in%20visiting%20Ado-Awaye%20and%20Iyake%20Lake."
    class="whatsapp-float"
    target="_blank"
@@ -590,8 +851,11 @@ footer {
    title="Chat with us on WhatsApp">
 
   <svg viewBox="0 0 32 32" aria-hidden="true">
+
     <path d="M16 .5C7.4.5.5 7.3.5 15.8c0 2.7.7 5.3 2.1 7.6L.4 31.5l8.4-2.2c2.2 1.2 4.7 1.8 7.2 1.8 8.5 0 15.4-6.9 15.4-15.4C31.4 7.3 24.5.5 16 .5zm0 27.9c-2.2 0-4.3-.6-6.2-1.7l-.4-.2-5 1.3 1.3-4.9-.3-.5a12.6 12.6 0 1 1 10.6 6zm6.9-9.4c-.4-.2-2.2-1.1-2.5-1.2-.4-.1-.6-.2-.9.2-.3.4-1 1.2-1.2 1.5-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.2-2.1-2.6-.2-.4 0-.6.2-.8l.6-.7c.2-.2.2-.4.4-.7.1-.3 0-.5 0-.7-.1-.2-.9-2-1.2-2.7-.3-.7-.6-.6-.9-.6h-.8c-.3 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3.1s1.3 3.5 1.5 3.8c.2.3 2.6 4 6.3 5.6.9.4 1.6.7 2.2.8.9.3 1.7.3 2.3.2.7-.1 2.2-.9 2.5-1.8.3-.9.3-1.7.2-1.8-.1-.2-.3-.3-.7-.5z"/>
+
   </svg>
+
 </a>
 
 </body>
