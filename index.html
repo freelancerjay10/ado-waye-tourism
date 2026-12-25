@@ -4,59 +4,312 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Explore Iyake Lake, Isage Rock, Elephant Tree and the cultural heritage of Ado-Awaye, Oyo State, Nigeria.">
+<meta name="description" content="Discover Iyake Lake, Isage Rock, Elephant Tree and the cultural heritage of Ado-Awaye, Oyo State, Nigeria.">
 <title>Ado-Awaye Tourism | Discover Nigeria</title>
 
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;background:#101b16;color:#fff;line-height:1.7}
-header{background:#102c21;padding:17px 6%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:1000}
-.logo{font-size:21px;font-weight:bold;color:#e8bd62}
-nav{display:flex;flex-wrap:wrap;gap:16px}
-nav a{color:white;text-decoration:none;font-size:14px}
-nav a:hover{color:#e8bd62}
-.hero{min-height:570px;display:flex;align-items:center;padding:70px 8%;background:linear-gradient(90deg,rgba(0,0,0,.85),rgba(0,0,0,.2)),url('images/iyake-lake.jpg') center/cover no-repeat}
-.hero-content{max-width:680px}
-.hero h1{font-size:clamp(38px,7vw,68px);line-height:1.15;margin-bottom:22px}
-.hero p{font-size:18px;margin-bottom:25px}
-.btn{display:inline-block;background:#d6aa48;color:#14251a;padding:13px 23px;border-radius:5px;font-weight:bold;text-decoration:none;margin:5px}
-section{padding:70px 7%}
-.section-title{text-align:center;margin-bottom:38px}
-.section-title h2{font-size:clamp(26px,4vw,36px);color:#e8bd62}
-.section-title p{color:#ddd;margin-top:8px}
-.intro{max-width:900px;margin:auto;text-align:center}
-.intro p{margin-bottom:16px}
-.dark-section{background:#1a2b23}
-.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:24px}
-.card{background:#20342a;border-radius:11px;overflow:hidden;border:1px solid #354a3b}
-.card img{width:100%;height:245px;object-fit:cover;display:block}
-.card-content{padding:20px}
-.card h3,.comparison h3{color:#e8bd62;margin-bottom:10px}
-.card p{font-size:14px;color:#e1e1e1}
-.comparison{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px;max-width:1000px;margin:auto}
-.comparison img{width:100%;height:270px;object-fit:cover;border-radius:10px}
-.story-text{max-width:850px;margin:30px auto;text-align:center}
-.culture{text-align:center}
-.culture p{max-width:850px;margin:15px auto}
-.cta{background:linear-gradient(120deg,#183c2b,#315d37);text-align:center}
-.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;max-width:950px;margin:30px auto}
-.contact-card{background:#203c2d;border:1px solid #527057;padding:25px 18px;border-radius:10px;text-align:center;overflow-wrap:anywhere}
-.contact-card h3{color:#e8bd62;margin-bottom:12px}
-.contact-card a{color:#fff;text-decoration:none}
-.contact-card a:hover{color:#e8bd62}
-.contact-icon{font-size:32px;margin-bottom:10px}
-.contact-note{text-align:center;color:#ddd;margin-top:20px}
-footer{background:#09120f;text-align:center;padding:27px 15px;color:#ccc;font-size:13px}
-.whatsapp-float{position:fixed;right:20px;bottom:25px;z-index:9999;width:62px;height:62px;background:#25D366;color:white;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;box-shadow:0 4px 15px rgba(0,0,0,.45)}
-.whatsapp-float svg{width:35px;height:35px;fill:white}
-@media(max-width:650px){
-header{flex-direction:column;gap:12px}
-nav{justify-content:center;gap:12px}
-nav a{font-size:12px}
-.hero{min-height:510px;padding:55px 6%}
-section{padding:50px 5%}
-.whatsapp-float{right:15px;bottom:20px;width:56px;height:56px}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #101b16;
+  color: #fff;
+  line-height: 1.7;
+}
+
+header {
+  background: #102c21;
+  padding: 17px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 21px;
+  font-weight: bold;
+  color: #e8bd62;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #e8bd62;
+}
+
+.hero {
+  min-height: 570px;
+  display: flex;
+  align-items: center;
+  padding: 70px 8%;
+  background:
+    linear-gradient(90deg, rgba(0,0,0,.85), rgba(0,0,0,.2)),
+    url("images/iyake-lake.jpg") center/cover no-repeat;
+}
+
+.hero-content {
+  max-width: 680px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 7vw, 68px);
+  line-height: 1.15;
+  margin-bottom: 22px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+.btn {
+  display: inline-block;
+  background: #d6aa48;
+  color: #14251a;
+  padding: 13px 23px;
+  border-radius: 5px;
+  font-weight: bold;
+  text-decoration: none;
+  margin: 5px;
+}
+
+.btn:hover {
+  background: #f1ce7d;
+}
+
+section {
+  padding: 70px 7%;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 38px;
+}
+
+.section-title h2 {
+  font-size: clamp(26px, 4vw, 36px);
+  color: #e8bd62;
+}
+
+.section-title p {
+  color: #ddd;
+  margin-top: 8px;
+}
+
+.intro {
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+}
+
+.intro p {
+  margin-bottom: 16px;
+}
+
+.dark-section {
+  background: #1a2b23;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+  gap: 24px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.card {
+  background: #20342a;
+  border-radius: 11px;
+  overflow: hidden;
+  border: 1px solid #354a3b;
+}
+
+.card img {
+  width: 100%;
+  height: 245px;
+  object-fit: cover;
+  display: block;
+}
+
+.card-content {
+  padding: 20px;
+}
+
+.card h3,
+.comparison h3 {
+  color: #e8bd62;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #e1e1e1;
+}
+
+.comparison {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 28px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.comparison img {
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+}
+
+.story-text {
+  max-width: 850px;
+  margin: 30px auto;
+  text-align: center;
+}
+
+.culture {
+  text-align: center;
+}
+
+.culture p {
+  max-width: 850px;
+  margin: 15px auto;
+}
+
+.cta {
+  background: linear-gradient(120deg, #183c2b, #315d37);
+  text-align: center;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+  max-width: 950px;
+  margin: 30px auto;
+}
+
+.contact-card {
+  background: #203c2d;
+  border: 1px solid #527057;
+  padding: 25px 18px;
+  border-radius: 10px;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.contact-card h3 {
+  color: #e8bd62;
+  margin-bottom: 12px;
+}
+
+.contact-card a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.contact-card a:hover {
+  color: #e8bd62;
+}
+
+.contact-icon {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.contact-note {
+  text-align: center;
+  color: #ddd;
+  margin-top: 20px;
+}
+
+footer {
+  background: #09120f;
+  text-align: center;
+  padding: 27px 15px;
+  color: #ccc;
+  font-size: 13px;
+}
+
+/* FIXED WHATSAPP BUTTON ON THE RIGHT */
+.whatsapp-float {
+  position: fixed;
+  right: 18px;
+  bottom: 22px;
+  z-index: 99999;
+  width: 62px;
+  height: 62px;
+  background: #25D366;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  box-shadow: 0 4px 18px rgba(0,0,0,.45);
+}
+
+.whatsapp-float svg {
+  width: 35px;
+  height: 35px;
+  fill: white;
+}
+
+@media(max-width:650px) {
+  header {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  nav a {
+    font-size: 12px;
+  }
+
+  .hero {
+    min-height: 510px;
+    padding: 55px 6%;
+  }
+
+  section {
+    padding: 50px 5%;
+  }
+
+  .whatsapp-float {
+    right: 15px;
+    bottom: 20px;
+    width: 56px;
+    height: 56px;
+  }
 }
 </style>
 </head>
@@ -64,177 +317,281 @@ section{padding:50px 5%}
 <body>
 
 <header>
-<div class="logo">ADO-AWAYE TOURISM</div>
-<nav>
-<a href="#home">Home</a>
-<a href="#attractions">Attractions</a>
-<a href="#mystery">Mysteries</a>
-<a href="#heritage">Heritage</a>
-<a href="#contact">Contact</a>
-</nav>
+  <div class="logo">ADO-AWAYE TOURISM</div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#attractions">Attractions</a>
+    <a href="#mystery">Iyake Lake</a>
+    <a href="#heritage">Heritage</a>
+    <a href="#contact">Contact</a>
+  </nav>
 </header>
 
 <main>
 
 <section class="hero" id="home">
-<div class="hero-content">
-<h1>Discover the Mystical Beauty of Ado-Awaye</h1>
-<p>Journey into the extraordinary world of Iyake Lake, ancient mountains, fascinating natural wonders and the rich cultural heritage of southwestern Nigeria.</p>
-<a class="btn" href="#attractions">Explore Ado-Awaye</a>
-<a class="btn" href="#contact">Plan Your Visit</a>
-</div>
+  <div class="hero-content">
+    <h1>Discover the Mystical Beauty of Ado-Awaye</h1>
+    <p>
+      Journey into the extraordinary world of Iyake Lake,
+      ancient mountains, fascinating natural wonders and
+      the rich cultural heritage of southwestern Nigeria.
+    </p>
+    <a class="btn" href="#attractions">Explore Ado-Awaye</a>
+    <a class="btn" href="#contact">Plan Your Visit</a>
+  </div>
 </section>
 
 <section>
-<div class="section-title">
-<h2>Welcome to Ado-Awaye</h2>
-<p>Where nature, history and legends come together.</p>
-</div>
-<div class="intro">
-<p>Welcome to Ado-Awaye, a historic community in Oyo State, Nigeria, known for its remarkable mountain landscape, natural attractions and fascinating traditions.</p>
-<p>At the heart of this destination lies the famous Iyake Lake, a remarkable natural landmark that continues to inspire curiosity and wonder.</p>
-<p>Whether you love adventure, nature, photography or cultural discovery, Ado-Awaye offers an experience worth exploring.</p>
-</div>
+  <div class="section-title">
+    <h2>Welcome to Ado-Awaye</h2>
+    <p>Where nature, history and legends come together.</p>
+  </div>
+
+  <div class="intro">
+    <p>
+      Welcome to Ado-Awaye, a historic community in Oyo State,
+      Nigeria, known for its remarkable mountain landscape,
+      natural attractions and fascinating traditions.
+    </p>
+
+    <p>
+      At the heart of this destination lies the famous Iyake Lake,
+      a remarkable natural landmark that continues to inspire
+      curiosity and wonder.
+    </p>
+
+    <p>
+      Whether you love adventure, nature, photography or cultural
+      discovery, Ado-Awaye offers an experience worth exploring.
+    </p>
+  </div>
 </section>
 
 <section class="dark-section" id="attractions">
-<div class="section-title">
-<h2>Explore Our Natural Attractions</h2>
-<p>Discover the wonders of Oke Ado-Awaye.</p>
-</div>
+  <div class="section-title">
+    <h2>Explore Our Natural Attractions</h2>
+    <p>Discover the remarkable sights of Ado-Awaye.</p>
+  </div>
 
-<div class="gallery">
+  <div class="gallery">
 
-<article class="card">
-<img src="images/iyake-lake.jpg" alt="Iyake Lake in Ado-Awaye" loading="lazy">
-<div class="card-content">
-<h3>Iyake Suspended Lake</h3>
-<p>Discover the extraordinary lake nestled within the Oke Ado mountain landscape. Its unusual setting and local legends make it a remarkable attraction.</p>
-</div>
-</article>
+    <article class="card">
+      <img src="images/iyake-lake.jpg"
+           alt="Iyake Lake in Ado-Awaye"
+           loading="lazy">
+      <div class="card-content">
+        <h3>Iyake Suspended Lake</h3>
+        <p>
+          Discover the extraordinary lake nestled within the
+          Oke Ado mountain landscape. Its unusual setting and
+          local legends make it a remarkable attraction.
+        </p>
+      </div>
+    </article>
 
-<article class="card">
-<img src="images/isage-rock.jpg" alt="Isage Rock at Ado-Awaye" loading="lazy">
-<div class="card-content">
-<h3>Isage Rock</h3>
-<p>Explore the fascinating rock formations of Oke Ado and experience the natural beauty of this historic mountain.</p>
-</div>
-</article>
+    <article class="card">
+      <img src="images/isage-rock.jpg"
+           alt="Isage Rock at Ado-Awaye"
+           loading="lazy">
+      <div class="card-content">
+        <h3>Isage Rock</h3>
+        <p>
+          Experience one of the fascinating natural landmarks
+          of the mountain and enjoy the striking scenery
+          surrounding Ado-Awaye.
+        </p>
+      </div>
+    </article>
 
-<article class="card">
-<img src="images/elephant-tree.jpg" alt="Elephant Tree at Oke Ado" loading="lazy">
-<div class="card-content">
-<h3>The Elephant Tree</h3>
-<p>Discover this distinctive natural attraction on the mountain and enjoy another memorable part of the Ado-Awaye journey.</p>
-</div>
-</article>
+    <article class="card">
+      <img src="images/elephant-tree.jpg"
+           alt="Elephant Tree at Oke Ado"
+           loading="lazy">
+      <div class="card-content">
+        <h3>The Elephant Tree</h3>
+        <p>
+          Discover this distinctive natural attraction on the
+          mountain and enjoy another memorable part of the
+          Ado-Awaye journey.
+        </p>
+      </div>
+    </article>
 
-<article class="card">
-<img src="images/mysterious-elders-foot.jpg" alt="Mysterious Elders Foot" loading="lazy">
-<div class="card-content">
-<h3>The Mysterious Elders' Foot</h3>
-<p>A fascinating landmark surrounded by local stories and traditions. Discover another mystery of Oke Ado.</p>
-</div>
-</article>
+    <article class="card">
+      <img src="images/mysterious-elders-foot.jpg"
+           alt="Mysterious Elders Foot"
+           loading="lazy">
+      <div class="card-content">
+        <h3>The Mysterious Elders' Foot</h3>
+        <p>
+          A fascinating landmark surrounded by local stories
+          and traditions. Discover another mystery of Oke Ado.
+        </p>
+      </div>
+    </article>
 
-</div>
+  </div>
 </section>
 
 <section id="mystery">
-<div class="section-title">
-<h2>The Mystery of the Hanging Lake</h2>
-<p>A fascinating comparison of remarkable natural landscapes.</p>
-</div>
+  <div class="section-title">
+    <h2>The Mystery of the Hanging Lake</h2>
+    <p>A fascinating look at remarkable mountain lakes.</p>
+  </div>
 
-<div class="comparison">
-<div>
-<img src="images/iyake-lake.jpg" alt="Iyake Lake Nigeria" loading="lazy">
-<h3>Iyake Lake – Nigeria</h3>
-<p>A remarkable lake high within the Oke Ado mountain landscape, treasured in local history and tradition.</p>
-</div>
+  <div class="comparison">
 
-<div>
-<img src="images/iyake-hanging-lake-comparison.png" alt="Iyake Lake and Colorado Hanging Lake comparison" loading="lazy">
-<h3>Hanging Lake Comparison</h3>
-<p>A visual introduction to remarkable mountain lakes, including the famous Hanging Lake in Colorado.</p>
-</div>
-</div>
+    <div>
+      <img src="images/iyake-lake.jpg"
+           alt="Iyake Lake Nigeria"
+           loading="lazy">
+      <h3>Iyake Lake – Nigeria</h3>
+      <p>
+        A remarkable lake high within the Oke Ado mountain
+        landscape, treasured in local history and tradition.
+      </p>
+    </div>
 
-<div class="story-text">
-<p>The unusual location of Iyake Lake has inspired generations of stories and curiosity. Its natural setting makes it one of the most intriguing features of the Ado-Awaye landscape.</p>
-</div>
+    <div>
+      <img src="images/iyake-hanging-lake-comparison.png"
+           alt="Iyake Lake and Colorado Hanging Lake comparison"
+           loading="lazy">
+      <h3>Hanging Lake Comparison</h3>
+      <p>
+        A visual introduction to remarkable mountain lakes,
+        including the famous Hanging Lake in Colorado.
+      </p>
+    </div>
+
+  </div>
+
+  <div class="story-text">
+    <p>
+      The unusual location of Iyake Lake has inspired
+      generations of stories and curiosity. Its natural
+      setting makes it one of the most intriguing features
+      of the Ado-Awaye landscape.
+    </p>
+  </div>
 </section>
 
 <section class="dark-section" id="heritage">
-<div class="section-title">
-<h2>History, Culture and Heritage</h2>
-<p>Discover the living heritage of Ado-Awaye.</p>
-</div>
-<div class="culture">
-<p>Ado-Awaye is more than a beautiful tourist destination. It is a community with a rich cultural identity, history and traditions passed down through generations.</p>
-<p>Its mountains, landmarks and local stories create an opportunity for visitors to connect with Yoruba heritage and experience the hospitality of the community.</p>
-<p>Come for the scenery. Stay for the stories. Leave with unforgettable memories.</p>
-</div>
+  <div class="section-title">
+    <h2>History, Culture and Heritage</h2>
+    <p>Discover the living heritage of Ado-Awaye.</p>
+  </div>
+
+  <div class="culture">
+    <p>
+      Ado-Awaye is more than a beautiful tourist destination.
+      It is a community with a rich cultural identity, history
+      and traditions passed down through generations.
+    </p>
+
+    <p>
+      Its mountains, landmarks and local stories create an
+      opportunity for visitors to connect with Yoruba heritage
+      and experience the hospitality of the community.
+    </p>
+
+    <p>
+      Come for the scenery. Stay for the stories.
+      Leave with unforgettable memories.
+    </p>
+  </div>
 </section>
 
 <section class="cta" id="contact">
-<div class="section-title">
-<h2>Plan Your Ado-Awaye Adventure</h2>
-<p>We are ready to help you discover Ado-Awaye.</p>
-</div>
+  <div class="section-title">
+    <h2>Plan Your Ado-Awaye Adventure</h2>
+    <p>We are ready to help you discover Ado-Awaye.</p>
+  </div>
 
-<p>Contact our tourism team for visitor enquiries, trip information and partnership opportunities.</p>
+  <p>
+    Contact our tourism team for visitor enquiries,
+    trip information and partnership opportunities.
+  </p>
 
-<div class="contact-grid">
+  <div class="contact-grid">
 
-<div class="contact-card">
-<div class="contact-icon">💬</div>
-<h3>WhatsApp Enquiries</h3>
-<p><a href="https://wa.me/2349026848509?text=Hello%2C%20I%20am%20interested%20in%20visiting%20Ado-Awaye." target="_blank" rel="noopener">+234 902 684 8509</a></p>
-<p style="margin-top:12px">Chat directly with our tourism team.</p>
-</div>
+    <div class="contact-card">
+      <div class="contact-icon">💬</div>
+      <h3>WhatsApp Enquiries</h3>
+      <p>
+        <a href="https://wa.me/2349026848509?text=Hello%2C%20I%20am%20interested%20in%20visiting%20Ado-Awaye."
+           target="_blank" rel="noopener">
+          +234 902 684 8509
+        </a>
+      </p>
+      <p style="margin-top:12px">
+        Chat directly with our tourism team.
+      </p>
+    </div>
 
-<div class="contact-card">
-<div class="contact-icon">✉️</div>
-<h3>Business Email</h3>
-<p><a href="mailto:contact@freelancerjay.store">contact@freelancerjay.store</a></p>
-<p style="margin-top:12px">For official enquiries and partnerships.</p>
-</div>
+    <div class="contact-card">
+      <div class="contact-icon">✉️</div>
+      <h3>Business Email</h3>
+      <p>
+        <a href="mailto:contact@freelancerjay.store">
+          contact@freelancerjay.store
+        </a>
+      </p>
+      <p style="margin-top:12px">
+        For official enquiries and partnerships.
+      </p>
+    </div>
 
-<div class="contact-card">
-<div class="contact-icon">📧</div>
-<h3>Alternative Email</h3>
-<p><a href="mailto:adeyemialao10@gmail.com">adeyemialao10@gmail.com</a></p>
-<p style="margin-top:12px">For general visitor enquiries.</p>
-</div>
+    <div class="contact-card">
+      <div class="contact-icon">📧</div>
+      <h3>Alternative Email</h3>
+      <p>
+        <a href="mailto:adeyemialao10@gmail.com">
+          adeyemialao10@gmail.com
+        </a>
+      </p>
+      <p style="margin-top:12px">
+        For general visitor enquiries.
+      </p>
+    </div>
 
-</div>
+  </div>
 
-<p class="contact-note">We welcome visitors, tourism partners, travel organisers and cultural explorers from around the world.</p>
+  <p class="contact-note">
+    We welcome visitors, tourism partners, travel organisers
+    and cultural explorers from around the world.
+  </p>
 
-<a class="btn" href="https://wa.me/2349026848509?text=Hello%2C%20I%20would%20like%20tourism%20information%20about%20Ado-Awaye." target="_blank" rel="noopener">Send a Tourism Enquiry</a>
+  <a class="btn"
+     href="https://wa.me/2349026848509?text=Hello%2C%20I%20would%20like%20tourism%20information%20about%20Ado-Awaye."
+     target="_blank" rel="noopener">
+    Send a Tourism Enquiry
+  </a>
 </section>
 
 </main>
 
 <footer>
-<p>© 2026 Ado-Awaye Tourism. All rights reserved.</p>
-<p>Explore Nature | Discover Heritage | Experience Ado-Awaye</p>
-<p>Oyo State, Nigeria</p>
-<p style="margin-top:10px">Business: contact@freelancerjay.store</p>
+  <p>© 2026 Ado-Awaye Tourism. All rights reserved.</p>
+  <p>Explore Nature | Discover Heritage | Experience Ado-Awaye</p>
+  <p>Oyo State, Nigeria</p>
+  <p style="margin-top:10px">
+    Business: contact@freelancerjay.store
+  </p>
 </footer>
 
 <!-- FLOATING WHATSAPP BUTTON -->
 <a href="https://wa.me/2349026848509?text=Hello%2C%20I%20am%20interested%20in%20visiting%20Ado-Awaye%20and%20Iyake%20Lake."
-class="whatsapp-float"
-target="_blank"
-rel="noopener"
-aria-label="Chat with Ado-Awaye Tourism on WhatsApp"
-title="Chat with us on WhatsApp">
+   class="whatsapp-float"
+   target="_blank"
+   rel="noopener"
+   aria-label="Chat with Ado-Awaye Tourism on WhatsApp"
+   title="Chat with us on WhatsApp">
 
-<svg viewBox="0 0 32 32" aria-hidden="true">
-<path d="M16 .5C7.4.5.5 7.3.5 15.8c0 2.7.7 5.3 2.1 7.6L.4 31.5l8.4-2.2c2.2 1.2 4.7 1.8 7.2 1.8 8.5 0 15.4-6.9 15.4-15.4C31.4 7.3 24.5.5 16 .5zm0 27.9c-2.2 0-4.3-.6-6.2-1.7l-.4-.2-5 1.3 1.3-4.9-.3-.5a12.6 12.6 0 1 1 10.6 6zm6.9-9.4c-.4-.2-2.2-1.1-2.5-1.2-.4-.1-.6-.2-.9.2-.3.4-1 1.2-1.2 1.5-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.2-2.1-2.6-.2-.4 0-.6.2-.8l.6-.7c.2-.2.2-.4.4-.7.1-.3 0-.5 0-.7-.1-.2-.9-2-1.2-2.7-.3-.7-.6-.6-.9-.6h-.8c-.3 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3.1s1.3 3.5 1.5 3.8c.2.3 2.6 4 6.3 5.6.9.4 1.6.7 2.2.8.9.3 1.7.3 2.3.2.7-.1 2.2-.9 2.5-1.8.3-.9.3-1.7.2-1.8-.1-.2-.3-.3-.7-.5z"/>
-</svg>
+  <svg viewBox="0 0 32 32" aria-hidden="true">
+    <path d="M16 .5C7.4.5.5 7.3.5 15.8c0 2.7.7 5.3 2.1 7.6L.4 31.5l8.4-2.2c2.2 1.2 4.7 1.8 7.2 1.8 8.5 0 15.4-6.9 15.4-15.4C31.4 7.3 24.5.5 16 .5zm0 27.9c-2.2 0-4.3-.6-6.2-1.7l-.4-.2-5 1.3 1.3-4.9-.3-.5a12.6 12.6 0 1 1 10.6 6zm6.9-9.4c-.4-.2-2.2-1.1-2.5-1.2-.4-.1-.6-.2-.9.2-.3.4-1 1.2-1.2 1.5-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.2-2.1-2.6-.2-.4 0-.6.2-.8l.6-.7c.2-.2.2-.4.4-.7.1-.3 0-.5 0-.7-.1-.2-.9-2-1.2-2.7-.3-.7-.6-.6-.9-.6h-.8c-.3 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3.1s1.3 3.5 1.5 3.8c.2.3 2.6 4 6.3 5.6.9.4 1.6.7 2.2.8.9.3 1.7.3 2.3.2.7-.1 2.2-.9 2.5-1.8.3-.9.3-1.7.2-1.8-.1-.2-.3-.3-.7-.5z"/>
+  </svg>
 </a>
 
 </body>
